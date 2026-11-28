@@ -100,14 +100,16 @@ export function SectorChart({
       .selectAll<SVGGElement, SectorSummary>('g.sector-row')
       .data(summaries, (d) => d.sector);
 
-    rows.exit().transition().duration(200).style('opacity', 0).remove();
+    // Avoid selection.transition() — d3-transition is not always patched onto
+    // namespace imports in the production bundle, which blanked the live site.
+    rows.exit().remove();
 
     const rowsEnter = rows
       .enter()
       .append('g')
       .attr('class', 'sector-row')
       .attr('role', 'listitem')
-      .style('opacity', 0)
+      .style('opacity', 1)
       .attr('transform', (_, i) => `translate(0,${i * ROW_H})`);
 
     rowsEnter
@@ -171,8 +173,6 @@ export function SectorChart({
     const merged = rowsEnter.merge(rows);
 
     merged
-      .transition()
-      .duration(280)
       .style('opacity', 1)
       .attr('transform', (_, i) => `translate(0,${i * ROW_H})`);
 
@@ -213,9 +213,6 @@ export function SectorChart({
       .attr('fill', (d) =>
         selectedSector === d.sector ? '#14532D' : '#2E5A44',
       )
-      .transition()
-      .duration(320)
-      .ease(d3.easeCubicOut)
       .attr('width', (d) => Math.max(x(d.totalPkr), 4));
 
     merged

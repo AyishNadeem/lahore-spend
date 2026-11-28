@@ -167,7 +167,7 @@ export function DataNotesFooter({
                 </p>
                 <div className="mt-3 flex flex-wrap gap-3 text-xs">
                   <a
-                    href="/data/lahore_public_money_verified.csv"
+                    href={`${import.meta.env.BASE_URL}data/lahore_public_money_verified.csv`}
                     download="lahore_public_money_verified.csv"
                     className="font-medium text-[#14532D] underline underline-offset-2"
                   >
@@ -177,7 +177,7 @@ export function DataNotesFooter({
                     ·
                   </span>
                   <a
-                    href="/data/lahore_public_money_verified.json"
+                    href={`${import.meta.env.BASE_URL}data/lahore_public_money_verified.json`}
                     download="lahore_public_money_verified.json"
                     className="font-medium text-[#14532D] underline underline-offset-2"
                   >

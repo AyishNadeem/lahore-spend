@@ -2,7 +2,7 @@ import { PublicMoneyRecord } from '../types/publicMoney';
 import { parsePublicMoneyCsv } from '../utils/csvParser';
 import { VERIFIED_RECORDS } from './verifiedData';
 
-export const DEFAULT_DATA_PATH = '/data/lahore_public_money_verified.json';
+export const DEFAULT_DATA_PATH = `${import.meta.env.BASE_URL}data/lahore_public_money_verified.json`;
 
 export interface LoadedDataset {
   records: PublicMoneyRecord[];

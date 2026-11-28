@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-11-29",
+  "all": {
+    "count": 547,
+    "tagged_count": 225,
+    "district_wide_count": 322,
+    "other_or_missing_count": 0,
+    "tagged_pct": 41.1,
+    "district_wide_pct": 58.9,
+    "tagged_pkr": 28553982530,
+    "district_wide_pkr": 93730340000,
+    "district_wide_pkr_pct": 76.6
+  },
+  "schemes": {
+    "count": 484,
+    "tagged_count": 162,
+    "district_wide_count": 322,
+    "other_or_missing_count": 0,
+    "tagged_pct": 33.5,
+    "district_wide_pct": 66.5,
+    "tagged_pkr": 24493636000,
+    "district_wide_pkr": 93730340000,
+    "district_wide_pkr_pct": 79.3
+  },
+  "tenders": {
+    "count": 63,
+    "tagged_count": 63,
+    "district_wide_count": 0,
+    "other_or_missing_count": 0,
+    "tagged_pct": 100.0,
+    "district_wide_pct": 0.0,
+    "tagged_pkr": 4060346530,
+    "district_wide_pkr": 0,
+    "district_wide_pkr_pct": 0.0
+  },
+  "note": "Tagged = one of five Lahore tehsils. District-Wide = official filing lists only 'Lahore' without a verifiable sub-locality. Absence of a tag is No data for choropleth joins \u2014 not zero spend."
+}

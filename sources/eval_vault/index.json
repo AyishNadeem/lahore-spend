@@ -3,18 +3,19 @@
   "note": "PSCA evaluations are stored under sources/psca_evals/. Other agencies are registered here as linked (portal URL) or pending until a downloadable evaluation PDF is archived locally.",
   "counts": {
     "by_status": {
-      "stored": 51,
-      "linked": 9,
+      "stored": 52,
+      "linked": 19,
       "pending": 1
     },
     "by_agency": {
       "psca": 53,
-      "lda": 5,
-      "wasa": 1,
-      "lwmc": 1,
+      "lda": 6,
+      "wasa": 5,
+      "lwmc": 2,
+      "other": 5,
       "idap": 1
     },
-    "total": 61
+    "total": 72
   },
   "entries": [
     {
@@ -616,6 +617,116 @@
       "status": "linked",
       "title": "Prequalification for Construction of Maryam Nawaz Institute of Pediatric Health Sciences, Lahore",
       "date": "2026-09-07"
+    },
+    {
+      "agency": "lda",
+      "filename": null,
+      "record_id": "LDA-JV-2026-JOHAR",
+      "remote_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "local_file": null,
+      "status": "linked",
+      "title": "Joint Venture: Restaurant/Caf\u00e9 (International Food Chains) at Civic Center, Khayaban-e-Firdousi, Johar Town",
+      "date": "2026-09-24"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2026-DEHRPINDI",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Provision / Improvement of Sewer Line and Construction of Disposal Station at Dehr Pindi Village (adjacent to DHA)",
+      "date": "2026-10-28"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2026-FLATS",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Rehabilitation and Upgradation of WASA Flats at Dubai Chowk, Allama Iqbal Town",
+      "date": "2026-11-18"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2026-TANKI3",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Construction of Remaining Superstructure and Allied Works at Tanki No. 03 Official Residence (Township)",
+      "date": "2026-11-18"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2025-LWWMP",
+      "remote_url": "https://wasalhr.punjab.gov.pk/node/52",
+      "local_file": null,
+      "status": "linked",
+      "title": "Lahore Wastewater and Drainage Management Project (LWWMP / LWDMP) \u2014 EPC Contractor Hiring",
+      "date": "2025-10-14"
+    },
+    {
+      "agency": "lwmc",
+      "filename": "LWMC-2026-SECONDARY-TRANSPORT_notice.pdf",
+      "record_id": "LWMC-2026-SECONDARY-TRANSPORT",
+      "remote_url": "https://lwmc.com.pk/storage/tender-notices/1792042153_1310202610262142424158257514.pdf",
+      "local_file": "sources/eval_vault/lwmc/LWMC-2026-SECONDARY-TRANSPORT_notice.pdf",
+      "status": "stored",
+      "title": "Hiring of Contractors for Secondary Waste Transportation to Dump Site (1 year, extendable)",
+      "date": "2026-10-13"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-PND-CORR",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Improvement / Uplifting of P&D Board Building, Lahore \u2014 Renovation of Corridors (Group No. 2)",
+      "date": "2026-11-23"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-PND-OFF",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Improvement / Uplifting of P&D Board Building, Lahore \u2014 Renovation of Offices (Group No. 3)",
+      "date": "2026-11-23"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-PPMU",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Establishment of Punjab Performance Management Unit (PPMU), I&C Wing, S&GAD, Lahore",
+      "date": "2026-11-06"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-LIFTS",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Passenger Lifts (1,250 kg) for Sports Wing Office Building at Punjab Land Record Authority Head Office, Lahore",
+      "date": "2026-11-12"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-PHA",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Establishment of PHA House in Lahore",
+      "date": "2026-09-06"
     },
     {
       "agency": "idap",

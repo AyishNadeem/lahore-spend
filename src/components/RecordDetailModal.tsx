@@ -254,36 +254,44 @@ export function RecordDetailModal({
               {formatPublishedDate(record.published_date)}
             </dd>
           </div>
-          {linkedRecords.length > 0 && (
-            <div className="grid grid-cols-1 gap-1 py-2.5 sm:grid-cols-3 sm:gap-4">
-              <dt className="font-medium text-[#57534E]">Related money trail</dt>
-              <dd className="space-y-1.5 sm:col-span-2">
-                <p className="text-[11px] leading-relaxed text-[#78716C]">
-                  Linked budget schemes and tenders from the same public-record trail.
-                  Open a row, then use its source link for the official PDF or portal.
-                </p>
-                {linkedRecords.map((lr) => (
-                  <button
-                    key={lr.id}
-                    type="button"
-                    onClick={() => onSelectRecord(lr)}
-                    className="flex w-full items-start gap-2 rounded border border-[#E5E2DC] bg-[#FAF9F6] p-2 text-left text-xs hover:border-[#14532D] cursor-pointer"
-                  >
-                    <GitCompare className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#14532D]" />
-                    <span className="min-w-0">
-                      <span className="inline-flex flex-wrap items-center gap-1.5">
-                        <span className="rounded bg-[#E7E4DD] px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-[#44403C]">
-                          {lr.type === 'tender' ? 'Tender' : 'ADP scheme'}
+          <div className="grid grid-cols-1 gap-1 py-2.5 sm:grid-cols-3 sm:gap-4">
+            <dt className="font-medium text-[#57534E]">Related money trail</dt>
+            <dd className="space-y-1.5 sm:col-span-2">
+              {linkedRecords.length > 0 ? (
+                <>
+                  <p className="text-[11px] leading-relaxed text-[#78716C]">
+                    Linked budget schemes and tenders from the same public-record trail.
+                    Open a row, then use its source link for the official PDF or portal.
+                  </p>
+                  {linkedRecords.map((lr) => (
+                    <button
+                      key={lr.id}
+                      type="button"
+                      onClick={() => onSelectRecord(lr)}
+                      className="flex w-full items-start gap-2 rounded border border-[#E5E2DC] bg-[#FAF9F6] p-2 text-left text-xs hover:border-[#14532D] cursor-pointer"
+                    >
+                      <GitCompare className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#14532D]" />
+                      <span className="min-w-0">
+                        <span className="inline-flex flex-wrap items-center gap-1.5">
+                          <span className="rounded bg-[#E7E4DD] px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-[#44403C]">
+                            {lr.type === 'tender' ? 'Tender' : 'ADP scheme'}
+                          </span>
+                          <strong className="font-mono text-[#14532D]">{lr.id}</strong>
                         </span>
-                        <strong className="font-mono text-[#14532D]">{lr.id}</strong>
+                        <span className="mt-0.5 block text-[#1C1917]">{lr.title}</span>
                       </span>
-                      <span className="mt-0.5 block text-[#1C1917]">{lr.title}</span>
-                    </span>
-                  </button>
-                ))}
-              </dd>
-            </div>
-          )}
+                    </button>
+                  ))}
+                </>
+              ) : (
+                <p className="text-xs leading-relaxed text-[#78716C]">
+                  {record.type === 'tender'
+                    ? 'No linked ADP scheme yet. We only connect rows when the public titles strongly match.'
+                    : 'No linked tender yet. Many budget schemes do not have a matching published tender in this archive.'}
+                </p>
+              )}
+            </dd>
+          </div>
           {record.type === 'tender' && record.procurement && (
             <div className="grid grid-cols-1 gap-1 py-2.5 sm:grid-cols-3 sm:gap-4">
               <dt className="font-medium text-[#57534E]">

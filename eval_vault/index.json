@@ -1,0 +1,742 @@
+{
+  "as_of": "2026-11-29",
+  "note": "PSCA evaluations are stored under sources/psca_evals/. Other agencies are registered here as linked (portal URL) or pending until a downloadable evaluation PDF is archived locally.",
+  "counts": {
+    "by_status": {
+      "stored": 52,
+      "linked": 19,
+      "pending": 1
+    },
+    "by_agency": {
+      "psca": 53,
+      "lda": 6,
+      "wasa": 5,
+      "lwmc": 2,
+      "other": 5,
+      "idap": 1
+    },
+    "total": 72
+  },
+  "entries": [
+    {
+      "agency": "psca",
+      "filename": "2024-01-26_Final-Evaluation.pdf",
+      "record_id": "PSCA/2023-12-28-STAT-LOT2",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2024/01/Final-Evaluation.pdf",
+      "local_file": "sources/psca_evals/2024-01-26_Final-Evaluation.pdf",
+      "status": "stored",
+      "title": "Final Evaluation",
+      "date": "2024-01-26"
+    },
+    {
+      "agency": "psca",
+      "filename": "2024-01-27_Final-Evaluation-of-E-Challan.pdf",
+      "record_id": "PSCA/2023-12-23-ECHALLAN",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2024/01/Final-Evaluation-of-E-Challan.pdf",
+      "local_file": "sources/psca_evals/2024-01-27_Final-Evaluation-of-E-Challan.pdf",
+      "status": "stored",
+      "title": "Final Evaluation of E- Challan",
+      "date": "2024-01-27"
+    },
+    {
+      "agency": "psca",
+      "filename": "2024-04-02_Final-Evaluation-Report_Chairs.pdf",
+      "record_id": "PSCA/2024-02-17-CHAIRS",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2024/04/Final-Evaluation-Report_Chairs.pdf",
+      "local_file": "sources/psca_evals/2024-04-02_Final-Evaluation-Report_Chairs.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report_Chairs",
+      "date": "2024-04-02"
+    },
+    {
+      "agency": "psca",
+      "filename": "2024-10-04_Evaluation-Report-4G-Sims-Data.pdf",
+      "record_id": "PSCA/09/06th September/24",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2024/10/Evaluation-Report-4G-Sims-Data.pdf",
+      "local_file": "sources/psca_evals/2024-10-04_Evaluation-Report-4G-Sims-Data.pdf",
+      "status": "stored",
+      "title": "Evaluation Report 4G Sims &#038; Data",
+      "date": "2024-10-04"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-01-10_Final-Evaluation-Report_PROCUREMENT-OF-FORTIGATE-200F.pdf",
+      "record_id": "PSCA/2024-11-27-FG200",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/01/Final-Evaluation-Report_PROCUREMENT-OF-FORTIGATE-200F.pdf",
+      "local_file": "sources/psca_evals/2025-01-10_Final-Evaluation-Report_PROCUREMENT-OF-FORTIGATE-200F.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report_PROCUREMENT OF FORTIGATE 200F",
+      "date": "2025-01-10"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-05-26_Final-Evaluation-Report.pdf",
+      "record_id": "PSCA/2025-04-05-ECHALLAN",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-Evaluation-Report.pdf",
+      "local_file": "sources/psca_evals/2025-05-26_Final-Evaluation-Report.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report",
+      "date": "2025-05-26"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-05-26_Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "record_id": "PSCA/2025-04-10-OFC-LOT23",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "local_file": "sources/psca_evals/2025-05-26_Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_MISCELLANEOUS EQUIPMENT",
+      "date": "2025-05-26"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-05-27_Final-evaluation-report_generators.pdf",
+      "record_id": "PSCA/2025-04-15-GEN",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-evaluation-report_generators.pdf",
+      "local_file": "sources/psca_evals/2025-05-27_Final-evaluation-report_generators.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_generators",
+      "date": "2025-05-27"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-04_Final-Evaluation-Report-RFP_Firewall.pdf",
+      "record_id": "PSCA/2025-05-15-FW-WAF",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-Evaluation-Report-RFP_Firewall.pdf",
+      "local_file": "sources/psca_evals/2025-06-04_Final-Evaluation-Report-RFP_Firewall.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report RFP_Firewall",
+      "date": "2025-06-04"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-04_Final-evaluation-report_Headphones.pdf",
+      "record_id": "PSCA/2025-05-12-HP",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Headphones.pdf",
+      "local_file": "sources/psca_evals/2025-06-04_Final-evaluation-report_Headphones.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_Headphones",
+      "date": "2025-06-04"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-04_Final-evaluation-report_Janitorial.pdf",
+      "record_id": "PSCA/2025-04-28-HOSTEL",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Janitorial.pdf",
+      "local_file": "sources/psca_evals/2025-06-04_Final-evaluation-report_Janitorial.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_Janitorial",
+      "date": "2025-06-04"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-04_Final-evaluation-report_Misc.pdf",
+      "record_id": null,
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Misc.pdf",
+      "local_file": "sources/psca_evals/2025-06-04_Final-evaluation-report_Misc.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_Misc",
+      "date": "2025-06-04"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-10_Final-evaluation-report_DVDs.pdf",
+      "record_id": "PSCA/2025-05-12-DVD",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_DVDs.pdf",
+      "local_file": "sources/psca_evals/2025-06-10_Final-evaluation-report_DVDs.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_DVDs",
+      "date": "2025-06-10"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-11_Final-evaluation-report-Stationary-and-Janitorial-Items.pdf",
+      "record_id": "PSCA/2025-04-30-STJAN",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report-Stationary-and-Janitorial-Items.pdf",
+      "local_file": "sources/psca_evals/2025-06-11_Final-evaluation-report-Stationary-and-Janitorial-Items.pdf",
+      "status": "stored",
+      "title": "Final evaluation report Stationary and Janitorial Items",
+      "date": "2025-06-11"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-13_Final-evaluation-report_Cellular.pdf",
+      "record_id": "PSCA/2025-05-15-CELL",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Cellular.pdf",
+      "local_file": "sources/psca_evals/2025-06-13_Final-evaluation-report_Cellular.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_Cellular",
+      "date": "2025-06-13"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-13_Final-evaluation-report_Mosque.pdf",
+      "record_id": "PSCA/2025-05-13-MOSQUE",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Mosque.pdf",
+      "local_file": "sources/psca_evals/2025-06-13_Final-evaluation-report_Mosque.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_Mosque",
+      "date": "2025-06-13"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-13_Final-evaluation-report_PABX.pdf",
+      "record_id": "PSCA/2025-04-30-PABX",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_PABX.pdf",
+      "local_file": "sources/psca_evals/2025-06-13_Final-evaluation-report_PABX.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_PABX",
+      "date": "2025-06-13"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-17_Final-evaluation-report.pdf",
+      "record_id": "PSCA/56/22nd April/25",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report.pdf",
+      "local_file": "sources/psca_evals/2025-06-17_Final-evaluation-report.pdf",
+      "status": "stored",
+      "title": "Final evaluation report",
+      "date": "2025-06-17"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-06-22_Final-Evaluation-Report-1.pdf",
+      "record_id": null,
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-Evaluation-Report-1.pdf",
+      "local_file": "sources/psca_evals/2025-06-22_Final-Evaluation-Report-1.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report",
+      "date": "2025-06-22"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-07-01_Final-evaluation-report.pdf",
+      "record_id": "PSCA/2025-05-22-AV",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report.pdf",
+      "local_file": "sources/psca_evals/2025-07-01_Final-evaluation-report.pdf",
+      "status": "stored",
+      "title": "Final evaluation report",
+      "date": "2025-07-01"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-07-17_Final-evaluation-report-1.pdf",
+      "record_id": "PSCA/2025-05-22-FENCE",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-1.pdf",
+      "local_file": "sources/psca_evals/2025-07-17_Final-evaluation-report-1.pdf",
+      "status": "stored",
+      "title": "Final evaluation report",
+      "date": "2025-07-17"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-07-21_Final-evaluation-report-2.pdf",
+      "record_id": "PSCA/2025-05-22-UVP",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-2.pdf",
+      "local_file": "sources/psca_evals/2025-07-21_Final-evaluation-report-2.pdf",
+      "status": "stored",
+      "title": "Final evaluation report",
+      "date": "2025-07-21"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-07-23_Final-evaluation-report-3.pdf",
+      "record_id": "PSCA/2025-05-22-RENTAL-LOT2",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-3.pdf",
+      "local_file": "sources/psca_evals/2025-07-23_Final-evaluation-report-3.pdf",
+      "status": "stored",
+      "title": "Final evaluation report",
+      "date": "2025-07-23"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-07-31_Final-evaluation-report_GUYED-MAST-TOWERS-.pdf",
+      "record_id": "PSCA/2025-06-15-TOWER",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report_GUYED-MAST-TOWERS-.pdf",
+      "local_file": "sources/psca_evals/2025-07-31_Final-evaluation-report_GUYED-MAST-TOWERS-.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_GUYED MAST TOWERS",
+      "date": "2025-07-31"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-08-18_Final-Evaluation-Report_Health_Insurance.pdf",
+      "record_id": "PSCA/2025-07-22-HEALTH",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-Evaluation-Report_Health_Insurance.pdf",
+      "local_file": "sources/psca_evals/2025-08-18_Final-Evaluation-Report_Health_Insurance.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report_Health_Insurance",
+      "date": "2025-08-18"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-08-21_Final-evaluation-report.pdf",
+      "record_id": "PSCA/2025-06-02-ACD",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-evaluation-report.pdf",
+      "local_file": "sources/psca_evals/2025-08-21_Final-evaluation-report.pdf",
+      "status": "stored",
+      "title": "Final evaluation report",
+      "date": "2025-08-21"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-08-26_Final-evaluation-report-OM-OFC-Kasur.pdf",
+      "record_id": "PSCA/2025-06-12-OFCK",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-evaluation-report-OM-OFC-Kasur.pdf",
+      "local_file": "sources/psca_evals/2025-08-26_Final-evaluation-report-OM-OFC-Kasur.pdf",
+      "status": "stored",
+      "title": "Final evaluation report-OM-OFC-Kasur",
+      "date": "2025-08-26"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-09-02_Final-evaluation-report-ups.pdf",
+      "record_id": "PSCA/2025-08-05-UPS",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/09/Final-evaluation-report-ups.pdf",
+      "local_file": "sources/psca_evals/2025-09-02_Final-evaluation-report-ups.pdf",
+      "status": "stored",
+      "title": "Final evaluation report ups",
+      "date": "2025-09-02"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-09-23_Final-evaluation-report.pdf",
+      "record_id": "PSCA/2025-05-24-EARTH",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/09/Final-evaluation-report.pdf",
+      "local_file": "sources/psca_evals/2025-09-23_Final-evaluation-report.pdf",
+      "status": "stored",
+      "title": "Final evaluation report",
+      "date": "2025-09-23"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-10-13_Final-evaluation-report_PROCUREMENT-OF-LTE-A-HANDSETS.pdf",
+      "record_id": "PSCA/2025-05-22-LTE",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/10/Final-evaluation-report_PROCUREMENT-OF-LTE-A-HANDSETS.pdf",
+      "local_file": "sources/psca_evals/2025-10-13_Final-evaluation-report_PROCUREMENT-OF-LTE-A-HANDSETS.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_PROCUREMENT OF LTE-A HANDSETS",
+      "date": "2025-10-13"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-10-28_Final-evaluation-report.pdf",
+      "record_id": "PSCA/2025-10-03-AUDIO-2",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/10/Final-evaluation-report.pdf",
+      "local_file": "sources/psca_evals/2025-10-28_Final-evaluation-report.pdf",
+      "status": "stored",
+      "title": "Final evaluation report",
+      "date": "2025-10-28"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-11-04_Final-evaluation-Report_Stationery.pdf",
+      "record_id": "PSCA/2025-09-18-STAT-LOT2",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report_Stationery.pdf",
+      "local_file": "sources/psca_evals/2025-11-04_Final-evaluation-Report_Stationery.pdf",
+      "status": "stored",
+      "title": "Final evaluation Report_Stationery",
+      "date": "2025-11-04"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-11-21_Final-evaluation-report_Headphones.pdf",
+      "record_id": "PSCA/2025-10-06-HP",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-report_Headphones.pdf",
+      "local_file": "sources/psca_evals/2025-11-21_Final-evaluation-report_Headphones.pdf",
+      "status": "stored",
+      "title": "Final evaluation report_Headphones",
+      "date": "2025-11-21"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-11-28_Final-evaluation-Report.pdf",
+      "record_id": "PSCA/2025-09-27-INFRA-LOT2",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report.pdf",
+      "local_file": "sources/psca_evals/2025-11-28_Final-evaluation-Report.pdf",
+      "status": "stored",
+      "title": "Final evaluation Report",
+      "date": "2025-11-28"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-12-18_Final-Evaluation-Report-1.pdf",
+      "record_id": "PSCA/16/3rd November/25",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/12/Final-Evaluation-Report-1.pdf",
+      "local_file": "sources/psca_evals/2025-12-18_Final-Evaluation-Report-1.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report (1)",
+      "date": "2025-12-18"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-12-18_Final-evaluation-Report.pdf",
+      "record_id": "PSCA/14/3rd November/25",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/12/Final-evaluation-Report.pdf",
+      "local_file": "sources/psca_evals/2025-12-18_Final-evaluation-Report.pdf",
+      "status": "stored",
+      "title": "Final evaluation Report",
+      "date": "2025-12-18"
+    },
+    {
+      "agency": "psca",
+      "filename": "2025-12-19_Final-Evaluation-Report-2.pdf",
+      "record_id": null,
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2025/12/Final-Evaluation-Report-2.pdf",
+      "local_file": "sources/psca_evals/2025-12-19_Final-Evaluation-Report-2.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report",
+      "date": "2025-12-19"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-01-17_Final-evaluation-Report-1.pdf",
+      "record_id": "PSCA/27/12th December/25",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-evaluation-Report-1.pdf",
+      "local_file": "sources/psca_evals/2026-01-17_Final-evaluation-Report-1.pdf",
+      "status": "stored",
+      "title": "Final evaluation Report (1)",
+      "date": "2026-01-17"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-01-28_Final-Evaluation-Report-light.pdf",
+      "record_id": "PSCA/20/04th December/25",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-Evaluation-Report-light.pdf",
+      "local_file": "sources/psca_evals/2026-01-28_Final-Evaluation-Report-light.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report light",
+      "date": "2026-01-28"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-01-28_Final-evaluation-report-Microvave-Links.pdf",
+      "record_id": "PSCA/26/11th December/25",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-evaluation-report-Microvave-Links.pdf",
+      "local_file": "sources/psca_evals/2026-01-28_Final-evaluation-report-Microvave-Links.pdf",
+      "status": "stored",
+      "title": "Final evaluation report Microvave Links",
+      "date": "2026-01-28"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-02-10_Final-evaluation-Report.pdf",
+      "record_id": null,
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/02/Final-evaluation-Report.pdf",
+      "local_file": "sources/psca_evals/2026-02-10_Final-evaluation-Report.pdf",
+      "status": "stored",
+      "title": "Final evaluation Report",
+      "date": "2026-02-10"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-02-13_Final-evaluation-report-2.pdf",
+      "record_id": "PSCA/32/24th December/25",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/02/Final-evaluation-report-2.pdf",
+      "local_file": "sources/psca_evals/2026-02-13_Final-evaluation-report-2.pdf",
+      "status": "stored",
+      "title": "Final evaluation report (2)",
+      "date": "2026-02-13"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-03-30_Final-Evaluation-Report-3.pdf",
+      "record_id": "PSCA/40/10th February/26",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Final-Evaluation-Report-3.pdf",
+      "local_file": "sources/psca_evals/2026-03-30_Final-Evaluation-Report-3.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report (3)",
+      "date": "2026-03-30"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-03-30_Final-evaluation-Report-3-1.pdf",
+      "record_id": "PSCA/39/31st January/26",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Final-evaluation-Report-3-1.pdf",
+      "local_file": "sources/psca_evals/2026-03-30_Final-evaluation-Report-3-1.pdf",
+      "status": "stored",
+      "title": "Final evaluation Report (3)",
+      "date": "2026-03-30"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-03-30_Finanl-evaluation-report.pdf",
+      "record_id": "PSCA/38/30th January/26",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Finanl-evaluation-report.pdf",
+      "local_file": "sources/psca_evals/2026-03-30_Finanl-evaluation-report.pdf",
+      "status": "stored",
+      "title": "Finanl evaluation report",
+      "date": "2026-03-30"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-08-12_Final-Evaluation-Report.pdf",
+      "record_id": "PSCA/59/18th June/26",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/08/Final-Evaluation-Report.pdf",
+      "local_file": "sources/psca_evals/2026-08-12_Final-Evaluation-Report.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report",
+      "date": "2026-08-12"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-10-20_Final-Evaluation-REport.pdf",
+      "record_id": "PSCA/06/18th September/26-27",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/10/Final-Evaluation-REport.pdf",
+      "local_file": "sources/psca_evals/2026-10-20_Final-Evaluation-REport.pdf",
+      "status": "stored",
+      "title": "Final Evaluation REport",
+      "date": "2026-10-20"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-10-22_Final-Evaluation-Report.pdf",
+      "record_id": "PSCA/03/11th September/26-27",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/10/Final-Evaluation-Report.pdf",
+      "local_file": "sources/psca_evals/2026-10-22_Final-Evaluation-Report.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report",
+      "date": "2026-10-22"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-11-03_Final-Evaluation.pdf",
+      "record_id": "PSCA/04/16th September/26-27",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-Evaluation.pdf",
+      "local_file": "sources/psca_evals/2026-11-03_Final-Evaluation.pdf",
+      "status": "stored",
+      "title": "Final Evaluation",
+      "date": "2026-11-03"
+    },
+    {
+      "agency": "psca",
+      "filename": "2026-11-13_Final-Evaluation-Report-2.pdf",
+      "record_id": "PSCA/02/04th September/26-27",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-Evaluation-Report-2.pdf",
+      "local_file": "sources/psca_evals/2026-11-13_Final-Evaluation-Report-2.pdf",
+      "status": "stored",
+      "title": "Final Evaluation Report (2)",
+      "date": "2026-11-13"
+    },
+    {
+      "agency": "psca",
+      "filename": null,
+      "record_id": "PSCA/13/23rd November/26-27",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-BD-antivirus.pdf",
+      "local_file": null,
+      "status": "linked",
+      "title": "Procurement of Endpoint Security (Antivirus) for PSCA",
+      "date": "2026-11-23"
+    },
+    {
+      "agency": "psca",
+      "filename": null,
+      "record_id": "PSCA/10/19th November/26-27",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-BD_Uniform.pdf",
+      "local_file": null,
+      "status": "linked",
+      "title": "Procurement of Uniform for PSCA (Lot I: PCO Uniform & Lot II: Support Staff Uniform)",
+      "date": "2026-11-19"
+    },
+    {
+      "agency": "psca",
+      "filename": null,
+      "record_id": "PSCA/08/12th November/26-27",
+      "remote_url": "https://psca.gop.pk/wp-content/uploads/2026/11/BD-Computer-stationery.pdf",
+      "local_file": null,
+      "status": "linked",
+      "title": "Procurement of Computer Stationery (Lot I: Toners & Lot II: DVDs) for PSCA",
+      "date": "2026-11-12"
+    },
+    {
+      "agency": "lda",
+      "filename": null,
+      "record_id": "LDA-UD-2026-ROHI",
+      "remote_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "local_file": null,
+      "status": "linked",
+      "title": "Integrated Development Along Rohi Nullah Drain (Azam Chowk to Gajjumatta)",
+      "date": "2026-11-05"
+    },
+    {
+      "agency": "lda",
+      "filename": null,
+      "record_id": "LDA-UD-2026-BKD",
+      "remote_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "local_file": null,
+      "status": "linked",
+      "title": "Construction of Bridge at Butcher Khana Distributary & Road Works (Budduke Sani to Rohi Nullah)",
+      "date": "2026-11-05"
+    },
+    {
+      "agency": "lda",
+      "filename": null,
+      "record_id": "LDA-UD-2026-FER1",
+      "remote_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "local_file": null,
+      "status": "linked",
+      "title": "Rehabilitation & Carpeting of Ferozepur Road (Section 1: Flyover to Butcher Khana Drain)",
+      "date": "2026-11-04"
+    },
+    {
+      "agency": "lda",
+      "filename": null,
+      "record_id": "LDA-UD-2026-FER2",
+      "remote_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "local_file": null,
+      "status": "linked",
+      "title": "Rehabilitation & Carpeting of Ferozepur Road (Section 2: Butcher Khana Drain to Rohi Nullah Bridge)",
+      "date": "2026-11-04"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2026-CGWC",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Shifting & Replacement of RCC Conduit (36-inch to 66-inch) along Circular Garden Walled City (Pkg-B)",
+      "date": "2026-09-28"
+    },
+    {
+      "agency": "lwmc",
+      "filename": "LWMC-2026-WEIGHBRIDGE_notice.pdf",
+      "record_id": "LWMC-2026-WEIGHBRIDGE",
+      "remote_url": "https://www.lwmc.com.pk/storage/tender-notices/1792042301_1310202603121105415477257532.pdf",
+      "local_file": "sources/eval_vault/lwmc/LWMC-2026-WEIGHBRIDGE_notice.pdf",
+      "status": "stored",
+      "title": "Supply, Installation & Commissioning of 2 Pitless Electronic Weighbridges at Lakhodair Landfill",
+      "date": "2026-09-24"
+    },
+    {
+      "agency": "lda",
+      "filename": null,
+      "record_id": "IDAP-2026-PQ-56",
+      "remote_url": "https://www.idap.pk/details/contractors",
+      "local_file": null,
+      "status": "linked",
+      "title": "Prequalification for Construction of Maryam Nawaz Institute of Pediatric Health Sciences, Lahore",
+      "date": "2026-09-07"
+    },
+    {
+      "agency": "lda",
+      "filename": null,
+      "record_id": "LDA-JV-2026-JOHAR",
+      "remote_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "local_file": null,
+      "status": "linked",
+      "title": "Joint Venture: Restaurant/Caf\u00e9 (International Food Chains) at Civic Center, Khayaban-e-Firdousi, Johar Town",
+      "date": "2026-09-24"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2026-DEHRPINDI",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Provision / Improvement of Sewer Line and Construction of Disposal Station at Dehr Pindi Village (adjacent to DHA)",
+      "date": "2026-10-28"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2026-FLATS",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Rehabilitation and Upgradation of WASA Flats at Dubai Chowk, Allama Iqbal Town",
+      "date": "2026-11-18"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2026-TANKI3",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Construction of Remaining Superstructure and Allied Works at Tanki No. 03 Official Residence (Township)",
+      "date": "2026-11-18"
+    },
+    {
+      "agency": "wasa",
+      "filename": null,
+      "record_id": "WASA-LHR-2025-LWWMP",
+      "remote_url": "https://wasalhr.punjab.gov.pk/node/52",
+      "local_file": null,
+      "status": "linked",
+      "title": "Lahore Wastewater and Drainage Management Project (LWWMP / LWDMP) \u2014 EPC Contractor Hiring",
+      "date": "2025-10-14"
+    },
+    {
+      "agency": "lwmc",
+      "filename": "LWMC-2026-SECONDARY-TRANSPORT_notice.pdf",
+      "record_id": "LWMC-2026-SECONDARY-TRANSPORT",
+      "remote_url": "https://lwmc.com.pk/storage/tender-notices/1792042153_1310202610262142424158257514.pdf",
+      "local_file": "sources/eval_vault/lwmc/LWMC-2026-SECONDARY-TRANSPORT_notice.pdf",
+      "status": "stored",
+      "title": "Hiring of Contractors for Secondary Waste Transportation to Dump Site (1 year, extendable)",
+      "date": "2026-10-13"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-PND-CORR",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Improvement / Uplifting of P&D Board Building, Lahore \u2014 Renovation of Corridors (Group No. 2)",
+      "date": "2026-11-23"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-PND-OFF",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Improvement / Uplifting of P&D Board Building, Lahore \u2014 Renovation of Offices (Group No. 3)",
+      "date": "2026-11-23"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-PPMU",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Establishment of Punjab Performance Management Unit (PPMU), I&C Wing, S&GAD, Lahore",
+      "date": "2026-11-06"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-LIFTS",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Passenger Lifts (1,250 kg) for Sports Wing Office Building at Punjab Land Record Authority Head Office, Lahore",
+      "date": "2026-11-12"
+    },
+    {
+      "agency": "other",
+      "filename": null,
+      "record_id": "CNW-LHR-2026-PHA",
+      "remote_url": "https://ep.punjab.gov.pk/",
+      "local_file": null,
+      "status": "linked",
+      "title": "Establishment of PHA House in Lahore",
+      "date": "2026-09-06"
+    },
+    {
+      "agency": "idap",
+      "filename": null,
+      "record_id": null,
+      "remote_url": null,
+      "local_file": null,
+      "status": "pending",
+      "title": "IDAP prequalification pages; evaluation PDFs when published.",
+      "date": null
+    }
+  ]
+}

@@ -317,8 +317,22 @@ def main() -> None:
             tl = v["title"].lower()
             if "wasa" in department.lower() and ("circular" in tl or "walled city" in tl) and "WASA-LHR-2026-CGWC" not in linked_ids:
                 linked_ids.append("WASA-LHR-2026-CGWC")
-            if ("pediatric" in tl or "paediatric" in tl or "children" in tl) and "IDAP-2026-PQ-56" not in linked_ids:
+            if "nawaz sharif medical district" in tl and "IDAP-2026-PQ-56" not in linked_ids:
                 linked_ids.append("IDAP-2026-PQ-56")
+            if "p&d board" in tl and "up-lifting" in tl.replace("uplifting", "up-lifting"):
+                for tid in ("CNW-LHR-2026-PND-CORR", "CNW-LHR-2026-PND-OFF"):
+                    if tid not in linked_ids:
+                        linked_ids.append(tid)
+            if "punjab performance management unit" in tl or "ppmu" in tl:
+                if "CNW-LHR-2026-PPMU" not in linked_ids:
+                    linked_ids.append("CNW-LHR-2026-PPMU")
+            if "water and waste water management" in tl or "lwwmp" in tl:
+                if "WASA-LHR-2025-LWWMP" not in linked_ids:
+                    linked_ids.append("WASA-LHR-2025-LWWMP")
+            if "ppic 3" in tl or "ppic3" in tl:
+                for tid in ("PSCA/13/23rd November/26-27", "PSCA/2025-05-22-AV"):
+                    if tid not in linked_ids:
+                        linked_ids.append(tid)
 
             notes_parts = [
                 f"Punjab ADP 2026-27 (GS {v['gs']}, {v['sector_raw']}).",
@@ -384,7 +398,7 @@ def main() -> None:
             linked_ids = [
                 lid
                 for lid in r.get("linked_ids", [])
-                if not lid.startswith(("PSCA", "LDA", "WASA", "LWMC", "IDAP"))
+                if not lid.startswith(("PSCA", "LDA", "WASA", "LWMC", "IDAP", "CNW"))
             ]
             for tid in tender_links_by_adp.get(rec_id, []):
                 if tid not in linked_ids:
@@ -393,8 +407,24 @@ def main() -> None:
             dept = r.get("department", "").lower()
             if "wasa" in dept and ("circular" in tl or "walled city" in tl) and "WASA-LHR-2026-CGWC" not in linked_ids:
                 linked_ids.append("WASA-LHR-2026-CGWC")
-            if ("pediatric" in tl or "paediatric" in tl or "children" in tl) and "IDAP-2026-PQ-56" not in linked_ids:
+            if "nawaz sharif medical district" in tl and "IDAP-2026-PQ-56" not in linked_ids:
                 linked_ids.append("IDAP-2026-PQ-56")
+            if "p&d board" in tl and ("up-lifting" in tl or "uplifting" in tl):
+                for tid in ("CNW-LHR-2026-PND-CORR", "CNW-LHR-2026-PND-OFF"):
+                    if tid not in linked_ids:
+                        linked_ids.append(tid)
+            if "punjab performance management unit" in tl or (
+                "ppmu" in tl and "performance" in tl
+            ):
+                if "CNW-LHR-2026-PPMU" not in linked_ids:
+                    linked_ids.append("CNW-LHR-2026-PPMU")
+            if "water and waste water management" in tl or "lwwmp" in tl:
+                if "WASA-LHR-2025-LWWMP" not in linked_ids:
+                    linked_ids.append("WASA-LHR-2025-LWWMP")
+            if "ppic 3" in tl or "ppic3" in tl:
+                for tid in ("PSCA/13/23rd November/26-27", "PSCA/2025-05-22-AV"):
+                    if tid not in linked_ids:
+                        linked_ids.append(tid)
             r["linked_ids"] = linked_ids
             diff_tag = (r.get("yoy") or {}).get("diff_tag")
             if diff_tag:

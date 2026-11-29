@@ -383,6 +383,20 @@ export default function App() {
             {copy.heroTitle}
           </h1>
           <p className="text-base leading-relaxed text-[#57534E]">{copy.heroLead}</p>
+          <div className="rounded-md border border-[#E8E4DC] bg-white/80 px-3.5 py-3">
+            <p className="text-[11px] font-medium uppercase tracking-wide text-[#78716C]">
+              {copy.researchQuestionLabel}
+            </p>
+            <p className="mt-1 text-sm leading-relaxed text-[#44403C]">
+              {copy.researchQuestion}
+            </p>
+            <a
+              href="#methods"
+              className="mt-2 inline-block text-xs font-medium text-[#14532D] underline-offset-2 hover:underline"
+            >
+              {copy.methodsLink}
+            </a>
+          </div>
           <p
             role="note"
             className="rounded-md border border-[#E8E4DC] bg-white/70 px-3.5 py-2.5 text-xs leading-relaxed text-[#57534E]"

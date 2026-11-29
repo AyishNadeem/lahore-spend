@@ -118,7 +118,10 @@ export const UI_COPY = {
     kicker: 'Lahore · verified public records',
     heroTitle: 'Public money in Lahore, in plain language',
     heroLead:
-      'A personal side project that visualises published Lahore tenders, bid evaluations, and ADP schemes in one place.',
+      'A personal side project that puts published Lahore ADP schemes, tenders, and bid evaluations in one place so you can follow a budget line to a related contract trail when the public record allows it.',
+    researchQuestionLabel: 'What this site tries to answer',
+    researchQuestion:
+      'For Lahore capital projects, can someone follow a published budget scheme to a related tender, and to bidder or PDF details when those are published?',
     disclaimerShort:
       'Not an investigation, accusation, or political campaign. Listing a project, cost change, or bidder does not imply wrongdoing, irregularity, or endorsement.',
     disclaimerFull:
@@ -133,6 +136,8 @@ export const UI_COPY = {
     tendersHeading: 'Tenders & evaluations',
     schemesHeading: 'ADP schemes ledger',
     dataNotesHeading: 'Data notes & sources',
+    methodsHeading: 'Methods & scope',
+    methodsLink: 'Methods',
     footerTagline: 'Independent side project · not political · not an investigation',
     statuses: {
       Advertised: 'Advertised',
@@ -168,6 +173,9 @@ export const UI_COPY = {
     heroTitle: 'لاہور کا سرکاری پیسہ، سادہ زبان میں',
     heroLead:
       'ایک ذاتی سائیڈ پراجیکٹ جو لاہور کے شائع شدہ ٹینڈرز، بولی جائزوں اور ADP منصوبوں کو ایک جگہ دکھاتا ہے۔',
+    researchQuestionLabel: 'What this site tries to answer',
+    researchQuestion:
+      'For Lahore capital projects, can someone follow a published budget scheme to a related tender, and to bidder or PDF details when those are published?',
     disclaimerShort:
       'یہ کوئی تفتیش، الزام یا سیاسی مہم نہیں۔ کسی منصوبے، لاگت کی تبدیلی یا بولی دہندہ کا اندراج بدعنوانی، بے ضابطگی یا تائید نہیں بتاتا۔',
     disclaimerFull:
@@ -182,6 +190,8 @@ export const UI_COPY = {
     tendersHeading: 'ٹینڈرز اور جائزے',
     schemesHeading: 'ADP اسکیمیں',
     dataNotesHeading: 'ڈیٹا نوٹس اور ذرائع',
+    methodsHeading: 'Methods & scope',
+    methodsLink: 'Methods',
     footerTagline: 'آزاد سائیڈ پراجیکٹ · غیر سیاسی · تفتیش نہیں',
     statuses: {
       Advertised: 'مشتہر شدہ',

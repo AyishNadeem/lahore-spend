@@ -26,6 +26,59 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from verified_tenders import VERIFIED_TENDERS as BASE_VERIFIED_TENDERS
 
 
+PPIC3_SCHEME = "ADP-012819202502029"
+
+# Tender title keywords that clearly sit under PPIC3 / PSCA field infrastructure.
+PPIC3_INFRA_KEYWORDS = (
+    "guyed mast",
+    "tower",
+    "dark fiber",
+    "optical fiber",
+    "microwave links",
+    "lte-a sites",
+    "earthing",
+    "grounding of surveillance",
+    "access control devices",
+    "voltage protection",
+    "fencing of psca",
+    "women hostel boundary",
+    "peb gym",
+    "gym & mosque",
+    "mosque at psca",
+    "at psca hq",
+    "maintenance work at mdc",
+    "mdc, pmu and drc",
+)
+
+
+def ensure_link(tender: Dict[str, Any], scheme_id: str) -> None:
+    links = tender.setdefault("linked_ids", [])
+    if scheme_id not in links:
+        links.append(scheme_id)
+
+
+def apply_high_confidence_tender_links(tenders: List[Dict[str, Any]]) -> None:
+    """Attach only strong scheme↔tender joins before reverse-indexing."""
+    for t in tenders:
+        title = (t.get("title") or "").lower()
+        tid = t.get("id") or ""
+        dept = (t.get("department") or "").lower()
+
+        if tid.startswith("PSCA") or "psca" in dept:
+            if any(k in title for k in PPIC3_INFRA_KEYWORDS):
+                ensure_link(t, PPIC3_SCHEME)
+            if "antivirus" in title or "endpoint security" in title:
+                ensure_link(t, PPIC3_SCHEME)
+
+        # Exact ADP title matches already encoded on some rows; keep helpers for rebuilds.
+        if tid in ("CNW-LHR-2026-PND-CORR", "CNW-LHR-2026-PND-OFF"):
+            ensure_link(t, "ADP-011698202207167")
+        if tid == "CNW-LHR-2026-PPMU":
+            ensure_link(t, "ADP-012819202510988")
+        if tid == "WASA-LHR-2025-LWWMP":
+            ensure_link(t, "ADP-011898201810478")
+        if tid == "IDAP-2026-PQ-56":
+            ensure_link(t, "ADP-015319202506350")
 
 
 def parse_adp_pdf(path: str, is_26: bool) -> Dict[str, Dict[str, Any]]:
@@ -214,6 +267,7 @@ def main() -> None:
     args = parser.parse_args()
 
     VERIFIED_TENDERS: List[Dict[str, Any]] = json.loads(json.dumps(BASE_VERIFIED_TENDERS))
+    apply_high_confidence_tender_links(VERIFIED_TENDERS)
 
     # Build tender reverse-link index
     tender_links_by_adp: Dict[str, List[str]] = {}

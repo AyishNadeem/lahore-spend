@@ -29,7 +29,7 @@
       "bids": []
     },
     "linked_ids": [
-      "ADP-014219202506100"
+      "ADP-012819202502029"
     ],
     "procurement": {
       "portal": "psca",
@@ -156,9 +156,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-011419202506094"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "epads",
       "tender_ref": "LDA-UD-2026-ROHI",
@@ -200,9 +198,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-011419202506094"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "epads",
       "tender_ref": "LDA-UD-2026-BKD",
@@ -244,9 +240,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-013119202506200"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "epads",
       "tender_ref": "LDA-UD-2026-FER1",
@@ -288,9 +282,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-013119202506200"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "epads",
       "tender_ref": "LDA-UD-2026-FER2",
@@ -378,9 +370,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-013419202605920"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "lwmc",
       "tender_ref": "LWMC-2026-WEIGHBRIDGE",
@@ -423,11 +413,7 @@
       "bids": []
     },
     "linked_ids": [
-      "ADP-015319202354174",
-      "ADP-015319202307507",
-      "ADP-015319202602090",
-      "ADP-015319202506350",
-      "ADP-010829202500253"
+      "ADP-015319202506350"
     ],
     "procurement": {
       "portal": "idap",
@@ -435,6 +421,476 @@
       "closing_date": null,
       "procedure": "Contractor Prequalification",
       "notice_url": "https://www.idap.pk/details/contractors",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "LDA-JV-2026-JOHAR",
+    "title": "Joint Venture: Restaurant/Café (International Food Chains) at Civic Center, Khayaban-e-Firdousi, Johar Town",
+    "type": "tender",
+    "department": "Lahore Development Authority (LDA) — Housing / Auctions",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 0,
+    "status": "Advertised",
+    "area": "Civic Center, M.A. Johar Town, Lahore",
+    "tehsil": "Model Town",
+    "corridor": "Khayaban-e-Firdousi / Johar Town",
+    "published_date": "2026-09-24",
+    "progress": "Not applicable",
+    "source_name": "LDA Tenders & Advertisement (JV Bidding Document)",
+    "source_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+    "is_sample": false,
+    "notes": "LDA published prequalification result and bidding document for two restaurant sites (Plots 4-A & 4-B) at Civic Center, Johar Town. Bid security PKR 3,000,000 per site. Estimated contract value not disclosed at bidding-document stage. Source: LDA Tenders & Advertisement page.",
+    "disclosure": {
+      "has_estimate_or_budget": false,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (JV / EOI)",
+      "estimate_pkr": null,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "LDA-JV-2026-JOHAR",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (JV / EOI)",
+      "notice_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "WASA-LHR-2026-DEHRPINDI",
+    "title": "Provision / Improvement of Sewer Line and Construction of Disposal Station at Dehr Pindi Village (adjacent to DHA)",
+    "type": "tender",
+    "department": "WASA Lahore (HUD&PHE Department)",
+    "sector": "Water & Sanitation",
+    "amount_pkr": 162780734,
+    "status": "Advertised",
+    "area": "Dehr Pindi Village / DHA adjacent, Lahore",
+    "tehsil": "Cantt",
+    "corridor": "DHA / Wahga Town",
+    "published_date": "2026-10-28",
+    "progress": "Not applicable",
+    "source_name": "WASA Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "WASA Lahore e-bid notice (IPL-11385) via Punjab e-Procurement. Estimated cost PKR 162,780,734; bid security 5% (PKR 8,139,036). Deadline 14 Nov 2026. Award not yet posted on open portals.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage (e-Procurement)",
+      "estimate_pkr": 162780734,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "WASA-LHR-2026-DEHRPINDI",
+      "closing_date": null,
+      "procedure": "Single Stage (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "WASA-LHR-2026-FLATS",
+    "title": "Rehabilitation and Upgradation of WASA Flats at Dubai Chowk, Allama Iqbal Town",
+    "type": "tender",
+    "department": "WASA Lahore (HUD&PHE Department)",
+    "sector": "Water & Sanitation",
+    "amount_pkr": 3407414,
+    "status": "Advertised",
+    "area": "Dubai Chowk, Allama Iqbal Town, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Allama Iqbal Town",
+    "published_date": "2026-11-18",
+    "progress": "Not applicable",
+    "source_name": "WASA Lahore / Punjab PPRA e-Procurement",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "WASA Lahore notice Ref DDP/134 on Punjab PPRA / e-Procurement. Estimated cost PKR 3,407,414; bid security PKR 102,222. Deadline 3 Dec 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage One Envelope (e-Procurement)",
+      "estimate_pkr": 3407414,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "WASA-LHR-2026-FLATS",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "WASA-LHR-2026-TANKI3",
+    "title": "Construction of Remaining Superstructure and Allied Works at Tanki No. 03 Official Residence (Township)",
+    "type": "tender",
+    "department": "WASA Lahore (HUD&PHE Department)",
+    "sector": "Water & Sanitation",
+    "amount_pkr": 2846325,
+    "status": "Advertised",
+    "area": "Township / Nishtar Town, Lahore",
+    "tehsil": "Model Town",
+    "corridor": "Township",
+    "published_date": "2026-11-18",
+    "progress": "Not applicable",
+    "source_name": "WASA Lahore / Punjab e-Procurement",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "WASA Lahore Tender No. XEN (O&M-II) N.T/26-27/01. Estimated cost PKR 2,846,325; bid security PKR 142,316. Deadline 5 Dec 2026. Technical sanction XEN (O&M-II) NT/4072-75 dated 17 Nov 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage One Envelope (e-Procurement)",
+      "estimate_pkr": 2846325,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "WASA-LHR-2026-TANKI3",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "WASA-LHR-2025-LWWMP",
+    "title": "Lahore Wastewater and Drainage Management Project (LWWMP / LWDMP) — EPC Contractor Hiring",
+    "type": "tender",
+    "department": "WASA Lahore (HUD&PHE Department)",
+    "sector": "Water & Sanitation",
+    "amount_pkr": 0,
+    "status": "Published",
+    "area": "Lahore District (wastewater / drainage project footprint)",
+    "tehsil": "Lahore District-Wide",
+    "corridor": "Citywide drainage",
+    "published_date": "2025-10-14",
+    "progress": "Not applicable",
+    "source_name": "WASA Lahore LWWMP Procurement Portal",
+    "source_url": "https://wasalhr.punjab.gov.pk/node/52",
+    "is_sample": false,
+    "notes": "WASA Lahore published Specific Procurement Notice (14 Oct 2025) and subsequent clarifications/addenda for EPC works under LWWMP. Technical tender evaluation result posted on WASA procurement pages. Contract award value not disclosed in the open evaluation listing fetched for this pass.",
+    "disclosure": {
+      "has_estimate_or_budget": false,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "International / EPC competitive bidding",
+      "estimate_pkr": null,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [
+      "ADP-011898201810478"
+    ],
+    "procurement": {
+      "portal": "wasa",
+      "tender_ref": "WASA-LHR-2025-LWWMP",
+      "closing_date": null,
+      "procedure": "International / EPC competitive bidding",
+      "notice_url": "https://wasalhr.punjab.gov.pk/node/52",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "LWMC-2026-SECONDARY-TRANSPORT",
+    "title": "Hiring of Contractors for Secondary Waste Transportation to Dump Site (1 year, extendable)",
+    "type": "tender",
+    "department": "Lahore Waste Management Company (LWMC)",
+    "sector": "Environment & Waste",
+    "amount_pkr": 0,
+    "status": "Unknown",
+    "area": "Lahore District (secondary haul to dump site)",
+    "tehsil": "Lahore District-Wide",
+    "corridor": "Citywide waste haul",
+    "published_date": "2026-10-13",
+    "progress": "Not applicable",
+    "source_name": "LWMC Tender Notice PDF",
+    "source_url": "https://lwmc.com.pk/storage/tender-notices/1792042153_1310202610262142424158257514.pdf",
+    "is_sample": false,
+    "notes": "LWMC tender notice published Oct 2026 (close 20 Oct 2026) for secondary waste transportation to dump site. Notice PDF archived locally; estimated cost not printed on the public notice page.",
+    "disclosure": {
+      "has_estimate_or_budget": false,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": true
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-PADS)",
+      "estimate_pkr": null,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "lwmc",
+      "tender_ref": "LWMC-2026-SECONDARY-TRANSPORT",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-PADS)",
+      "notice_url": "https://lwmc.com.pk/storage/tender-notices/1792042153_1310202610262142424158257514.pdf",
+      "evaluation_url": "https://lwmc.com.pk/storage/tender-notices/1792042153_1310202610262142424158257514.pdf",
+      "local_pdf": "sources/eval_vault/lwmc/LWMC-2026-SECONDARY-TRANSPORT_notice.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-PND-CORR",
+    "title": "Improvement / Uplifting of P&D Board Building, Lahore — Renovation of Corridors (Group No. 2)",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 2nd Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 111043000,
+    "status": "Advertised",
+    "area": "P&D Board Building, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-11-23",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 2nd Buildings Division Lahore e-tender (Dawn notice 23 Nov 2026). Estimated cost PKR 111,043,000; earnest money PKR 5,552,150. Deadline 9 Dec 2026. Technical sanction C.E. No. CEB(CZ)/1523/D(I) dated 18 Nov 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 111043000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [
+      "ADP-011698202207167"
+    ],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-PND-CORR",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-PND-OFF",
+    "title": "Improvement / Uplifting of P&D Board Building, Lahore — Renovation of Offices (Group No. 3)",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 2nd Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 88644000,
+    "status": "Advertised",
+    "area": "P&D Board Building, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-11-23",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 2nd Buildings Division Lahore e-tender (paired with corridor package). Estimated cost PKR 88,644,000; earnest money PKR 4,432,200. Deadline 9 Dec 2026. Technical sanction C.E. No. CEB(CZ)/1524/D(I) dated 18 Nov 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 88644000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [
+      "ADP-011698202207167"
+    ],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-PND-OFF",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-PPMU",
+    "title": "Establishment of Punjab Performance Management Unit (PPMU), I&C Wing, S&GAD, Lahore",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 5th Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 58046000,
+    "status": "Advertised",
+    "area": "S&GAD / I&C Wing, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-11-06",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 5th Buildings Division Lahore e-tender. Estimated cost PKR 58,046,000; earnest money PKR 2,902,300. Bid deadline 20 Nov 2026. Award not confirmed on open portals at ingest time.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 58046000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [
+      "ADP-012819202510988"
+    ],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-PPMU",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-LIFTS",
+    "title": "Passenger Lifts (1,250 kg) for Sports Wing Office Building at Punjab Land Record Authority Head Office, Lahore",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 7th Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 16000000,
+    "status": "Advertised",
+    "area": "PLRA Head Office / Sports Wing, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-11-12",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 7th Buildings Division Lahore e-tender. Estimated cost PKR 16,000,000; earnest money PKR 800,000. Deadline 25 Nov 2026. Technical sanction S.E. letter No. SEBL-1359/DT dated 20 Oct 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 16000000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-LIFTS",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-PHA",
+    "title": "Establishment of PHA House in Lahore",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 7th Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 167186000,
+    "status": "Advertised",
+    "area": "PHA House, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-09-06",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 7th Buildings Division Lahore e-tender. Estimated cost PKR 167,186,000; earnest money PKR 8,359,300. Online bid deadline 23 Sep 2026. Award status not confirmed on open portals at ingest time.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 167186000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-PHA",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
       "evaluation_url": null,
       "local_pdf": null,
       "epads_ref": null,
@@ -2326,7 +2782,7 @@
       ]
     },
     "linked_ids": [
-      "ADP-014219202506100"
+      "ADP-012819202502029"
     ],
     "procurement": {
       "portal": "psca",
@@ -3651,9 +4107,7 @@
       "spent_delta_pkr": 13978418000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [
-      "IDAP-2026-PQ-56"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -5131,9 +5585,7 @@
       "spent_delta_pkr": 3112000000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [
-      "IDAP-2026-PQ-56"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -6199,9 +6651,7 @@
       "spent_delta_pkr": null,
       "diff_tag": "New in FY 2026–27"
     },
-    "linked_ids": [
-      "IDAP-2026-PQ-56"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -7228,9 +7678,7 @@
       "spent_delta_pkr": null,
       "diff_tag": "New in FY 2026–27"
     },
-    "linked_ids": [
-      "LWMC-2026-WEIGHBRIDGE"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -8298,7 +8746,10 @@
       "spent_delta_pkr": 50000000,
       "diff_tag": "Expenditure Increased"
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "CNW-LHR-2026-PND-CORR",
+      "CNW-LHR-2026-PND-OFF"
+    ],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -8913,7 +9364,9 @@
       "spent_delta_pkr": 0,
       "diff_tag": "No Expenditure Delta"
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "WASA-LHR-2025-LWWMP"
+    ],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -12644,10 +13097,7 @@
       "spent_delta_pkr": 282000000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [
-      "LDA-UD-2026-ROHI",
-      "LDA-UD-2026-BKD"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -12688,7 +13138,9 @@
       "spent_delta_pkr": null,
       "diff_tag": "New in FY 2026–27"
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "CNW-LHR-2026-PPMU"
+    ],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -14492,10 +14944,7 @@
       "spent_delta_pkr": 1123999000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [
-      "LDA-UD-2026-FER1",
-      "LDA-UD-2026-FER2"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -15930,9 +16379,7 @@
       "spent_delta_pkr": 35000000,
       "diff_tag": "Expenditure Increased"
     },
-    "linked_ids": [
-      "IDAP-2026-PQ-56"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -18679,7 +19126,10 @@
       "spent_delta_pkr": 444374000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "PSCA/13/23rd November/26-27",
+      "PSCA/2025-05-22-AV"
+    ],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,

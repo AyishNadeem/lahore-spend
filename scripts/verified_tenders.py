@@ -87,7 +87,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         estimate_pkr=3575000,
         awarded_pkr=None,
         area="Qurban Lines, Lahore",
-        linked_ids=["ADP-014219202506100"],
+        linked_ids=["ADP-012819202502029"],
         source_name="PSCA Active Tenders / Bidding Document",
     ),
     eval_tender(
@@ -137,7 +137,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         status="Advertised",
         estimate_pkr=104920000,
         awarded_pkr=None,
-        linked_ids=["ADP-011419202506094"],
+        linked_ids=[],
         source_name="LDA / Punjab e-PADS Notice",
         procurement={
             "portal": "epads",
@@ -164,7 +164,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         status="Advertised",
         estimate_pkr=230960000,
         awarded_pkr=None,
-        linked_ids=["ADP-011419202506094"],
+        linked_ids=[],
         source_name="LDA / Punjab e-PADS Notice",
         procurement={
             "portal": "epads",
@@ -191,7 +191,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         status="Advertised",
         estimate_pkr=128020000,
         awarded_pkr=None,
-        linked_ids=["ADP-013119202506200"],
+        linked_ids=[],
         source_name="LDA / Punjab e-PADS Notice",
         procurement={
             "portal": "epads",
@@ -218,7 +218,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         status="Advertised",
         estimate_pkr=212780000,
         awarded_pkr=None,
-        linked_ids=["ADP-013119202506200"],
+        linked_ids=[],
         source_name="LDA / Punjab e-PADS Notice",
         procurement={
             "portal": "epads",
@@ -271,7 +271,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         corridor="Ring Road North / Lakhodair",
         status="Unknown",
         awarded_pkr=None,
-        linked_ids=["ADP-013419202605920"],
+        linked_ids=[],
         source_name="LWMC Tender Notice PDF",
         procurement={
             "portal": "lwmc",
@@ -298,7 +298,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         corridor="Ferozepur Road",
         status="Unknown",
         awarded_pkr=None,
-        linked_ids=["ADP-015319202354174", "ADP-015319202307507", "ADP-015319202602090"],
+        linked_ids=["ADP-015319202506350"],
         source_name="IDAP Contractors Prequalification Portal",
         procurement={
             "portal": "idap",
@@ -431,6 +431,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         corridor="Citywide drainage",
         status="Published",
         awarded_pkr=None,
+        linked_ids=["ADP-011898201810478"],
         source_name="WASA Lahore LWWMP Procurement Portal",
         procurement={
             "portal": "wasa",
@@ -456,7 +457,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         corridor="Citywide waste haul",
         status="Unknown",
         awarded_pkr=None,
-        linked_ids=["ADP-013419202605920"],
+        linked_ids=[],
         source_name="LWMC Tender Notice PDF",
         procurement={
             "portal": "lwmc",
@@ -484,6 +485,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         status="Advertised",
         estimate_pkr=111043000,
         awarded_pkr=None,
+        linked_ids=["ADP-011698202207167"],
         source_name="C&W Lahore / Punjab e-Procurement notice",
         procurement={
             "portal": "epads",
@@ -511,6 +513,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         status="Advertised",
         estimate_pkr=88644000,
         awarded_pkr=None,
+        linked_ids=["ADP-011698202207167"],
         source_name="C&W Lahore / Punjab e-Procurement notice",
         procurement={
             "portal": "epads",
@@ -538,6 +541,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         status="Advertised",
         estimate_pkr=58046000,
         awarded_pkr=None,
+        linked_ids=["ADP-012819202510988"],
         source_name="C&W Lahore / Punjab e-Procurement notice",
         procurement={
             "portal": "epads",
@@ -1067,7 +1071,7 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
             {"bidder": "M/s Future Point Technologies", "amount_pkr": 5602074, "rank": "2nd Lowest Evaluated"},
         ],
         "Stored PDF: 2025-07-01_Final-evaluation-report.pdf. Previous annual antivirus renewal cycle prior to Nov 2026 endpoint tender.",
-        linked_ids=["ADP-014219202506100"],
+        linked_ids=["ADP-012819202502029"],
     ),
     eval_tender(
         "PSCA/2025-05-22-LTE",
@@ -1375,3 +1379,4 @@ VERIFIED_TENDERS: List[Dict[str, Any]] = [
         "Stored PDF: 2024-01-27_Final-Evaluation-of-E-Challan.pdf. Ten qualified bidders spanning PKR 21.68M to PKR 54.75M.",
     ),
 ]
+

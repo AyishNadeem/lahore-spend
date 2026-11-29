@@ -52,6 +52,58 @@ export function DataNotesFooter({
             <p className="max-w-prose text-sm leading-relaxed text-[#44403C]">
               {UI_COPY[lang].disclaimerFull}
             </p>
+
+            <section
+              id="methods"
+              aria-labelledby="methods-heading"
+              className="max-w-prose rounded-md border border-[#E8E4DC] bg-[#FAF9F6] p-4"
+            >
+              <h3
+                id="methods-heading"
+                className="text-sm font-semibold text-[#1C1917]"
+              >
+                {UI_COPY[lang].methodsHeading}
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-[#57534E]">
+                <span className="font-medium text-[#1C1917]">
+                  {UI_COPY[lang].researchQuestionLabel}:
+                </span>{' '}
+                {UI_COPY[lang].researchQuestion}
+              </p>
+              <ul className="mt-3 list-disc space-y-2 ps-4 text-xs leading-relaxed text-[#57534E]">
+                <li>
+                  <span className="font-medium text-[#1C1917]">In scope:</span>{' '}
+                  Lahore-only ADP capital schemes from the Punjab ADP books, plus
+                  verified Lahore-related tenders and evaluation notices with a
+                  public source link.
+                </li>
+                <li>
+                  <span className="font-medium text-[#1C1917]">Out of scope:</span>{' '}
+                  multi-district ADP bundles, day-to-day recurrent spend
+                  (salaries, pensions, utilities), and awards that are not
+                  published in an open notice or PDF.
+                </li>
+                <li>
+                  <span className="font-medium text-[#1C1917]">Years:</span> ADP
+                  comparison covers FY 2025–26 → FY 2026–27. Procurement rows are
+                  mostly 2023–2026 and still denser for PSCA than for LDA, WASA,
+                  LWMC, or C&amp;W.
+                </li>
+                <li>
+                  <span className="font-medium text-[#1C1917]">How links work:</span>{' '}
+                  scheme ↔ tender links are added only when titles, agency, and
+                  place strongly match. Weak matches are left unlinked on
+                  purpose.
+                </li>
+                <li>
+                  <span className="font-medium text-[#1C1917]">Known gaps:</span>{' '}
+                  many ADP rows stay District-Wide (no clear tehsil); many
+                  tenders have no linked scheme yet; bidder/award detail exists
+                  only when an evaluation PDF was published.
+                </li>
+              </ul>
+            </section>
+
             <p className="max-w-prose text-sm leading-relaxed text-[#44403C]">
               All <strong>{recordCount}</strong> active records were extracted
               and cross-checked on <strong>November 28, 2026</strong> directly

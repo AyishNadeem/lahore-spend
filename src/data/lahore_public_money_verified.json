@@ -1583,7 +1583,9 @@
         }
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/26/11th December/25",
@@ -1747,7 +1749,9 @@
         "M/s United Engineering & Construction Company"
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/14/3rd November/25",
@@ -1981,7 +1985,9 @@
         }
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-09-27-INFRA-LOT1",
@@ -2034,7 +2040,9 @@
         }
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-09-27-INFRA-LOT2",
@@ -2325,7 +2333,9 @@
         }
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-06-15-TOWER",
@@ -2378,7 +2388,9 @@
         }
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-06-12-OFCK",
@@ -2455,7 +2467,9 @@
         "M/s MMB Technologies"
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-06-02-ACD",
@@ -2508,7 +2522,9 @@
         }
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-05-24-EARTH",
@@ -2564,7 +2580,9 @@
         "M/s Nexus Builders (Pvt.) Ltd."
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-05-22-FENCE",
@@ -2617,7 +2635,9 @@
         }
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-05-22-UVP",
@@ -3069,7 +3089,9 @@
         }
       ]
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202502029"
+    ],
     "procurement": {
       "portal": "psca",
       "tender_ref": "PSCA/2025-05-13-MOSQUE",
@@ -19128,7 +19150,18 @@
     },
     "linked_ids": [
       "PSCA/13/23rd November/26-27",
-      "PSCA/2025-05-22-AV"
+      "PSCA/26/11th December/25",
+      "PSCA/14/3rd November/25",
+      "PSCA/2025-09-27-INFRA-LOT1",
+      "PSCA/2025-09-27-INFRA-LOT2",
+      "PSCA/2025-06-15-TOWER",
+      "PSCA/2025-06-12-OFCK",
+      "PSCA/2025-06-02-ACD",
+      "PSCA/2025-05-24-EARTH",
+      "PSCA/2025-05-22-FENCE",
+      "PSCA/2025-05-22-UVP",
+      "PSCA/2025-05-22-AV",
+      "PSCA/2025-05-13-MOSQUE"
     ],
     "disclosure": {
       "has_estimate_or_budget": true,

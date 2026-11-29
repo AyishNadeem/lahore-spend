@@ -29,7 +29,7 @@
       "bids": []
     },
     "linked_ids": [
-      "ADP-014219202506100"
+      "ADP-012819202502029"
     ],
     "procurement": {
       "portal": "psca",
@@ -156,9 +156,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-011419202506094"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "epads",
       "tender_ref": "LDA-UD-2026-ROHI",
@@ -200,9 +198,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-011419202506094"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "epads",
       "tender_ref": "LDA-UD-2026-BKD",
@@ -244,9 +240,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-013119202506200"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "epads",
       "tender_ref": "LDA-UD-2026-FER1",
@@ -288,9 +282,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-013119202506200"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "epads",
       "tender_ref": "LDA-UD-2026-FER2",
@@ -378,9 +370,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-013419202605920"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "lwmc",
       "tender_ref": "LWMC-2026-WEIGHBRIDGE",
@@ -423,11 +413,7 @@
       "bids": []
     },
     "linked_ids": [
-      "ADP-015319202354174",
-      "ADP-015319202307507",
-      "ADP-015319202602090",
-      "ADP-015319202506350",
-      "ADP-010829202500253"
+      "ADP-015319202506350"
     ],
     "procurement": {
       "portal": "idap",
@@ -638,7 +624,9 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-011898201810478"
+    ],
     "procurement": {
       "portal": "wasa",
       "tender_ref": "WASA-LHR-2025-LWWMP",
@@ -680,9 +668,7 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [
-      "ADP-013419202605920"
-    ],
+    "linked_ids": [],
     "procurement": {
       "portal": "lwmc",
       "tender_ref": "LWMC-2026-SECONDARY-TRANSPORT",
@@ -724,7 +710,9 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-011698202207167"
+    ],
     "procurement": {
       "portal": "epads",
       "tender_ref": "CNW-LHR-2026-PND-CORR",
@@ -766,7 +754,9 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-011698202207167"
+    ],
     "procurement": {
       "portal": "epads",
       "tender_ref": "CNW-LHR-2026-PND-OFF",
@@ -808,7 +798,9 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "ADP-012819202510988"
+    ],
     "procurement": {
       "portal": "epads",
       "tender_ref": "CNW-LHR-2026-PPMU",
@@ -2790,7 +2782,7 @@
       ]
     },
     "linked_ids": [
-      "ADP-014219202506100"
+      "ADP-012819202502029"
     ],
     "procurement": {
       "portal": "psca",
@@ -4115,9 +4107,7 @@
       "spent_delta_pkr": 13978418000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [
-      "IDAP-2026-PQ-56"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -5595,9 +5585,7 @@
       "spent_delta_pkr": 3112000000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [
-      "IDAP-2026-PQ-56"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -6663,9 +6651,7 @@
       "spent_delta_pkr": null,
       "diff_tag": "New in FY 2026–27"
     },
-    "linked_ids": [
-      "IDAP-2026-PQ-56"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -7692,10 +7678,7 @@
       "spent_delta_pkr": null,
       "diff_tag": "New in FY 2026–27"
     },
-    "linked_ids": [
-      "LWMC-2026-WEIGHBRIDGE",
-      "LWMC-2026-SECONDARY-TRANSPORT"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -8763,7 +8746,10 @@
       "spent_delta_pkr": 50000000,
       "diff_tag": "Expenditure Increased"
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "CNW-LHR-2026-PND-CORR",
+      "CNW-LHR-2026-PND-OFF"
+    ],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -9378,7 +9364,9 @@
       "spent_delta_pkr": 0,
       "diff_tag": "No Expenditure Delta"
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "WASA-LHR-2025-LWWMP"
+    ],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -13109,10 +13097,7 @@
       "spent_delta_pkr": 282000000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [
-      "LDA-UD-2026-ROHI",
-      "LDA-UD-2026-BKD"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -13153,7 +13138,9 @@
       "spent_delta_pkr": null,
       "diff_tag": "New in FY 2026–27"
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "CNW-LHR-2026-PPMU"
+    ],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -14957,10 +14944,7 @@
       "spent_delta_pkr": 1123999000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [
-      "LDA-UD-2026-FER1",
-      "LDA-UD-2026-FER2"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -16395,9 +16379,7 @@
       "spent_delta_pkr": 35000000,
       "diff_tag": "Expenditure Increased"
     },
-    "linked_ids": [
-      "IDAP-2026-PQ-56"
-    ],
+    "linked_ids": [],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,
@@ -19144,7 +19126,10 @@
       "spent_delta_pkr": 444374000,
       "diff_tag": "Cost Revised"
     },
-    "linked_ids": [],
+    "linked_ids": [
+      "PSCA/13/23rd November/26-27",
+      "PSCA/2025-05-22-AV"
+    ],
     "disclosure": {
       "has_estimate_or_budget": true,
       "has_evaluation_or_award": false,

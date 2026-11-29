@@ -30,7 +30,18 @@
     },
     "linked_ids": [
       "ADP-014219202506100"
-    ]
+    ],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/13/23rd November/26-27",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-BD-antivirus.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-BD-antivirus.pdf",
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/10/19th November/26-27",
@@ -61,7 +72,18 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/10/19th November/26-27",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-BD_Uniform.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-BD_Uniform.pdf",
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/08/12th November/26-27",
@@ -92,7 +114,18 @@
       "awarded_pkr": null,
       "bids": []
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/08/12th November/26-27",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/11/BD-Computer-stationery.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/11/BD-Computer-stationery.pdf",
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "LDA-UD-2026-ROHI",
@@ -125,7 +158,18 @@
     },
     "linked_ids": [
       "ADP-011419202506094"
-    ]
+    ],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "LDA-UD-2026-ROHI",
+      "closing_date": "2026-11-20",
+      "procedure": "Single Stage Two Envelope (e-PADS)",
+      "notice_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": "ep.punjab.gov.pk",
+      "ppra_ref": null
+    }
   },
   {
     "id": "LDA-UD-2026-BKD",
@@ -158,7 +202,18 @@
     },
     "linked_ids": [
       "ADP-011419202506094"
-    ]
+    ],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "LDA-UD-2026-BKD",
+      "closing_date": "2026-11-20",
+      "procedure": "Single Stage Two Envelope (e-PADS)",
+      "notice_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": "ep.punjab.gov.pk",
+      "ppra_ref": null
+    }
   },
   {
     "id": "LDA-UD-2026-FER1",
@@ -191,7 +246,18 @@
     },
     "linked_ids": [
       "ADP-013119202506200"
-    ]
+    ],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "LDA-UD-2026-FER1",
+      "closing_date": "2026-11-19",
+      "procedure": "e-PADS Open Tender",
+      "notice_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": "ep.punjab.gov.pk",
+      "ppra_ref": null
+    }
   },
   {
     "id": "LDA-UD-2026-FER2",
@@ -224,7 +290,18 @@
     },
     "linked_ids": [
       "ADP-013119202506200"
-    ]
+    ],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "LDA-UD-2026-FER2",
+      "closing_date": "2026-11-19",
+      "procedure": "e-PADS Open Tender",
+      "notice_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": "ep.punjab.gov.pk",
+      "ppra_ref": null
+    }
   },
   {
     "id": "WASA-LHR-2026-CGWC",
@@ -259,7 +336,18 @@
       "ADP-011809202408209",
       "ADP-011898201604593",
       "ADP-011819202410336"
-    ]
+    ],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "WASA-LHR-2026-CGWC",
+      "closing_date": "2026-10-21",
+      "procedure": "e-PADS Open Competitive Bidding",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": "ep.punjab.gov.pk",
+      "ppra_ref": null
+    }
   },
   {
     "id": "LWMC-2026-WEIGHBRIDGE",
@@ -292,7 +380,18 @@
     },
     "linked_ids": [
       "ADP-013419202605920"
-    ]
+    ],
+    "procurement": {
+      "portal": "lwmc",
+      "tender_ref": "LWMC-2026-WEIGHBRIDGE",
+      "closing_date": "2026-10-13",
+      "procedure": "Single Stage Two Envelope (e-PADS)",
+      "notice_url": "https://www.lwmc.com.pk/storage/tender-notices/1792042301_1310202603121105415477257532.pdf",
+      "evaluation_url": null,
+      "local_pdf": "sources/eval_vault/lwmc/LWMC-2026-WEIGHBRIDGE_notice.pdf",
+      "epads_ref": "ep.punjab.gov.pk",
+      "ppra_ref": null
+    }
   },
   {
     "id": "IDAP-2026-PQ-56",
@@ -329,7 +428,482 @@
       "ADP-015319202602090",
       "ADP-015319202506350",
       "ADP-010829202500253"
-    ]
+    ],
+    "procurement": {
+      "portal": "idap",
+      "tender_ref": "IDAP-2026-PQ-56",
+      "closing_date": null,
+      "procedure": "Contractor Prequalification",
+      "notice_url": "https://www.idap.pk/details/contractors",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "LDA-JV-2026-JOHAR",
+    "title": "Joint Venture: Restaurant/Café (International Food Chains) at Civic Center, Khayaban-e-Firdousi, Johar Town",
+    "type": "tender",
+    "department": "Lahore Development Authority (LDA) — Housing / Auctions",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 0,
+    "status": "Advertised",
+    "area": "Civic Center, M.A. Johar Town, Lahore",
+    "tehsil": "Model Town",
+    "corridor": "Khayaban-e-Firdousi / Johar Town",
+    "published_date": "2026-09-24",
+    "progress": "Not applicable",
+    "source_name": "LDA Tenders & Advertisement (JV Bidding Document)",
+    "source_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+    "is_sample": false,
+    "notes": "LDA published prequalification result and bidding document for two restaurant sites (Plots 4-A & 4-B) at Civic Center, Johar Town. Bid security PKR 3,000,000 per site. Estimated contract value not disclosed at bidding-document stage. Source: LDA Tenders & Advertisement page.",
+    "disclosure": {
+      "has_estimate_or_budget": false,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (JV / EOI)",
+      "estimate_pkr": null,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "LDA-JV-2026-JOHAR",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (JV / EOI)",
+      "notice_url": "https://lda.gop.pk/resource-center/tenders-advertisement",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "WASA-LHR-2026-DEHRPINDI",
+    "title": "Provision / Improvement of Sewer Line and Construction of Disposal Station at Dehr Pindi Village (adjacent to DHA)",
+    "type": "tender",
+    "department": "WASA Lahore (HUD&PHE Department)",
+    "sector": "Water & Sanitation",
+    "amount_pkr": 162780734,
+    "status": "Advertised",
+    "area": "Dehr Pindi Village / DHA adjacent, Lahore",
+    "tehsil": "Cantt",
+    "corridor": "DHA / Wahga Town",
+    "published_date": "2026-10-28",
+    "progress": "Not applicable",
+    "source_name": "WASA Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "WASA Lahore e-bid notice (IPL-11385) via Punjab e-Procurement. Estimated cost PKR 162,780,734; bid security 5% (PKR 8,139,036). Deadline 14 Nov 2026. Award not yet posted on open portals.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage (e-Procurement)",
+      "estimate_pkr": 162780734,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "WASA-LHR-2026-DEHRPINDI",
+      "closing_date": null,
+      "procedure": "Single Stage (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "WASA-LHR-2026-FLATS",
+    "title": "Rehabilitation and Upgradation of WASA Flats at Dubai Chowk, Allama Iqbal Town",
+    "type": "tender",
+    "department": "WASA Lahore (HUD&PHE Department)",
+    "sector": "Water & Sanitation",
+    "amount_pkr": 3407414,
+    "status": "Advertised",
+    "area": "Dubai Chowk, Allama Iqbal Town, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Allama Iqbal Town",
+    "published_date": "2026-11-18",
+    "progress": "Not applicable",
+    "source_name": "WASA Lahore / Punjab PPRA e-Procurement",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "WASA Lahore notice Ref DDP/134 on Punjab PPRA / e-Procurement. Estimated cost PKR 3,407,414; bid security PKR 102,222. Deadline 3 Dec 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage One Envelope (e-Procurement)",
+      "estimate_pkr": 3407414,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "WASA-LHR-2026-FLATS",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "WASA-LHR-2026-TANKI3",
+    "title": "Construction of Remaining Superstructure and Allied Works at Tanki No. 03 Official Residence (Township)",
+    "type": "tender",
+    "department": "WASA Lahore (HUD&PHE Department)",
+    "sector": "Water & Sanitation",
+    "amount_pkr": 2846325,
+    "status": "Advertised",
+    "area": "Township / Nishtar Town, Lahore",
+    "tehsil": "Model Town",
+    "corridor": "Township",
+    "published_date": "2026-11-18",
+    "progress": "Not applicable",
+    "source_name": "WASA Lahore / Punjab e-Procurement",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "WASA Lahore Tender No. XEN (O&M-II) N.T/26-27/01. Estimated cost PKR 2,846,325; bid security PKR 142,316. Deadline 5 Dec 2026. Technical sanction XEN (O&M-II) NT/4072-75 dated 17 Nov 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage One Envelope (e-Procurement)",
+      "estimate_pkr": 2846325,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "WASA-LHR-2026-TANKI3",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "WASA-LHR-2025-LWWMP",
+    "title": "Lahore Wastewater and Drainage Management Project (LWWMP / LWDMP) — EPC Contractor Hiring",
+    "type": "tender",
+    "department": "WASA Lahore (HUD&PHE Department)",
+    "sector": "Water & Sanitation",
+    "amount_pkr": 0,
+    "status": "Published",
+    "area": "Lahore District (wastewater / drainage project footprint)",
+    "tehsil": "Lahore District-Wide",
+    "corridor": "Citywide drainage",
+    "published_date": "2025-10-14",
+    "progress": "Not applicable",
+    "source_name": "WASA Lahore LWWMP Procurement Portal",
+    "source_url": "https://wasalhr.punjab.gov.pk/node/52",
+    "is_sample": false,
+    "notes": "WASA Lahore published Specific Procurement Notice (14 Oct 2025) and subsequent clarifications/addenda for EPC works under LWWMP. Technical tender evaluation result posted on WASA procurement pages. Contract award value not disclosed in the open evaluation listing fetched for this pass.",
+    "disclosure": {
+      "has_estimate_or_budget": false,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "International / EPC competitive bidding",
+      "estimate_pkr": null,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "wasa",
+      "tender_ref": "WASA-LHR-2025-LWWMP",
+      "closing_date": null,
+      "procedure": "International / EPC competitive bidding",
+      "notice_url": "https://wasalhr.punjab.gov.pk/node/52",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "LWMC-2026-SECONDARY-TRANSPORT",
+    "title": "Hiring of Contractors for Secondary Waste Transportation to Dump Site (1 year, extendable)",
+    "type": "tender",
+    "department": "Lahore Waste Management Company (LWMC)",
+    "sector": "Environment & Waste",
+    "amount_pkr": 0,
+    "status": "Unknown",
+    "area": "Lahore District (secondary haul to dump site)",
+    "tehsil": "Lahore District-Wide",
+    "corridor": "Citywide waste haul",
+    "published_date": "2026-10-13",
+    "progress": "Not applicable",
+    "source_name": "LWMC Tender Notice PDF",
+    "source_url": "https://lwmc.com.pk/storage/tender-notices/1792042153_1310202610262142424158257514.pdf",
+    "is_sample": false,
+    "notes": "LWMC tender notice published Oct 2026 (close 20 Oct 2026) for secondary waste transportation to dump site. Notice PDF archived locally; estimated cost not printed on the public notice page.",
+    "disclosure": {
+      "has_estimate_or_budget": false,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": true
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-PADS)",
+      "estimate_pkr": null,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [
+      "ADP-013419202605920"
+    ],
+    "procurement": {
+      "portal": "lwmc",
+      "tender_ref": "LWMC-2026-SECONDARY-TRANSPORT",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-PADS)",
+      "notice_url": "https://lwmc.com.pk/storage/tender-notices/1792042153_1310202610262142424158257514.pdf",
+      "evaluation_url": "https://lwmc.com.pk/storage/tender-notices/1792042153_1310202610262142424158257514.pdf",
+      "local_pdf": "sources/eval_vault/lwmc/LWMC-2026-SECONDARY-TRANSPORT_notice.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-PND-CORR",
+    "title": "Improvement / Uplifting of P&D Board Building, Lahore — Renovation of Corridors (Group No. 2)",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 2nd Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 111043000,
+    "status": "Advertised",
+    "area": "P&D Board Building, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-11-23",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 2nd Buildings Division Lahore e-tender (Dawn notice 23 Nov 2026). Estimated cost PKR 111,043,000; earnest money PKR 5,552,150. Deadline 9 Dec 2026. Technical sanction C.E. No. CEB(CZ)/1523/D(I) dated 18 Nov 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 111043000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-PND-CORR",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-PND-OFF",
+    "title": "Improvement / Uplifting of P&D Board Building, Lahore — Renovation of Offices (Group No. 3)",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 2nd Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 88644000,
+    "status": "Advertised",
+    "area": "P&D Board Building, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-11-23",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 2nd Buildings Division Lahore e-tender (paired with corridor package). Estimated cost PKR 88,644,000; earnest money PKR 4,432,200. Deadline 9 Dec 2026. Technical sanction C.E. No. CEB(CZ)/1524/D(I) dated 18 Nov 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 88644000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-PND-OFF",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-PPMU",
+    "title": "Establishment of Punjab Performance Management Unit (PPMU), I&C Wing, S&GAD, Lahore",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 5th Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 58046000,
+    "status": "Advertised",
+    "area": "S&GAD / I&C Wing, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-11-06",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 5th Buildings Division Lahore e-tender. Estimated cost PKR 58,046,000; earnest money PKR 2,902,300. Bid deadline 20 Nov 2026. Award not confirmed on open portals at ingest time.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 58046000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-PPMU",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-LIFTS",
+    "title": "Passenger Lifts (1,250 kg) for Sports Wing Office Building at Punjab Land Record Authority Head Office, Lahore",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 7th Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 16000000,
+    "status": "Advertised",
+    "area": "PLRA Head Office / Sports Wing, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-11-12",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 7th Buildings Division Lahore e-tender. Estimated cost PKR 16,000,000; earnest money PKR 800,000. Deadline 25 Nov 2026. Technical sanction S.E. letter No. SEBL-1359/DT dated 20 Oct 2026.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 16000000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-LIFTS",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
+  },
+  {
+    "id": "CNW-LHR-2026-PHA",
+    "title": "Establishment of PHA House in Lahore",
+    "type": "tender",
+    "department": "Communication & Works (C&W) Department, Punjab — 7th Buildings Division Lahore",
+    "sector": "Local Civic & Sports",
+    "amount_pkr": 167186000,
+    "status": "Advertised",
+    "area": "PHA House, Lahore",
+    "tehsil": "Lahore City",
+    "corridor": "Lahore civic core",
+    "published_date": "2026-09-06",
+    "progress": "Not applicable",
+    "source_name": "C&W Lahore / Punjab e-Procurement notice",
+    "source_url": "https://ep.punjab.gov.pk/",
+    "is_sample": false,
+    "notes": "C&W 7th Buildings Division Lahore e-tender. Estimated cost PKR 167,186,000; earnest money PKR 8,359,300. Online bid deadline 23 Sep 2026. Award status not confirmed on open portals at ingest time.",
+    "disclosure": {
+      "has_estimate_or_budget": true,
+      "has_evaluation_or_award": false,
+      "has_location": true,
+      "has_primary_pdf": false
+    },
+    "bid_summary": {
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "estimate_pkr": 167186000,
+      "awarded_pkr": null,
+      "bids": []
+    },
+    "linked_ids": [],
+    "procurement": {
+      "portal": "epads",
+      "tender_ref": "CNW-LHR-2026-PHA",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (e-Procurement)",
+      "notice_url": "https://ep.punjab.gov.pk/",
+      "evaluation_url": null,
+      "local_pdf": null,
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/06/18th September/26-27",
@@ -374,7 +948,18 @@
         "M/s SMART COMPARE (Pvt.) Ltd."
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/06/18th September/26-27",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/10/Final-Evaluation-REport.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/10/Final-Evaluation-REport.pdf",
+      "local_pdf": "sources/psca_evals/2026-10-20_Final-Evaluation-REport.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/04/16th September/26-27",
@@ -411,7 +996,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/04/16th September/26-27",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-Evaluation.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-Evaluation.pdf",
+      "local_pdf": "sources/psca_evals/2026-11-03_Final-Evaluation.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/03/11th September/26-27",
@@ -458,7 +1054,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/03/11th September/26-27",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (Item-Wise Rate Evaluation)",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/10/Final-Evaluation-Report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/10/Final-Evaluation-Report.pdf",
+      "local_pdf": "sources/psca_evals/2026-10-22_Final-Evaluation-Report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/02/04th September/26-27",
@@ -533,7 +1140,18 @@
         "M/s Quality Traders"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/02/04th September/26-27",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (Item-Wise Rate Evaluation)",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-Evaluation-Report-2.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/11/Final-Evaluation-Report-2.pdf",
+      "local_pdf": "sources/psca_evals/2026-11-13_Final-Evaluation-Report-2.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/59/18th June/26",
@@ -619,7 +1237,18 @@
         "M/s Anees Brothers Services (Pvt.) Ltd. (No bid on e-PADS)"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/59/18th June/26",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/08/Final-Evaluation-Report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/08/Final-Evaluation-Report.pdf",
+      "local_pdf": "sources/psca_evals/2026-08-12_Final-Evaluation-Report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/40/10th February/26",
@@ -684,7 +1313,18 @@
         "M/s HWB Company"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/40/10th February/26",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (Item-Wise Rate Evaluation)",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Final-Evaluation-Report-3.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Final-Evaluation-Report-3.pdf",
+      "local_pdf": "sources/psca_evals/2026-03-30_Final-Evaluation-Report-3.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/39/31st January/26",
@@ -726,7 +1366,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/39/31st January/26",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Final-evaluation-Report-3-1.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Final-evaluation-Report-3-1.pdf",
+      "local_pdf": "sources/psca_evals/2026-03-30_Final-evaluation-Report-3-1.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/38/30th January/26",
@@ -763,7 +1414,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/38/30th January/26",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Finanl-evaluation-report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/03/Finanl-evaluation-report.pdf",
+      "local_pdf": "sources/psca_evals/2026-03-30_Finanl-evaluation-report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/32/24th December/25",
@@ -818,7 +1480,18 @@
         "M/s MECA Engineers"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/32/24th December/25",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/02/Final-evaluation-report-2.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/02/Final-evaluation-report-2.pdf",
+      "local_pdf": "sources/psca_evals/2026-02-13_Final-evaluation-report-2.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/27/12th December/25",
@@ -860,7 +1533,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/27/12th December/25",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-evaluation-Report-1.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-evaluation-Report-1.pdf",
+      "local_pdf": "sources/psca_evals/2026-01-17_Final-evaluation-Report-1.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/26/11th December/25",
@@ -907,7 +1591,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/26/11th December/25",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-evaluation-report-Microvave-Links.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-evaluation-report-Microvave-Links.pdf",
+      "local_pdf": "sources/psca_evals/2026-01-28_Final-evaluation-report-Microvave-Links.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/20/04th December/25",
@@ -951,7 +1646,18 @@
         "M/s New Leafs"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/20/04th December/25",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-Evaluation-Report-light.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2026/01/Final-Evaluation-Report-light.pdf",
+      "local_pdf": "sources/psca_evals/2026-01-28_Final-Evaluation-Report-light.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/16/3rd November/25",
@@ -998,7 +1704,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/16/3rd November/25",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/12/Final-Evaluation-Report-1.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/12/Final-Evaluation-Report-1.pdf",
+      "local_pdf": "sources/psca_evals/2025-12-18_Final-Evaluation-Report-1.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/14/3rd November/25",
@@ -1038,7 +1755,18 @@
         "M/s United Engineering & Construction Company"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/14/3rd November/25",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/12/Final-evaluation-Report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/12/Final-evaluation-Report.pdf",
+      "local_pdf": "sources/psca_evals/2025-12-18_Final-evaluation-Report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-10-06-HP",
@@ -1080,7 +1808,18 @@
         "M/s Reliance Solutions"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-10-06-HP",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-report_Headphones.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-report_Headphones.pdf",
+      "local_pdf": "sources/psca_evals/2025-11-21_Final-evaluation-report_Headphones.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-10-03-AUDIO-1",
@@ -1128,7 +1867,18 @@
         "M/s OTEC"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-10-03-AUDIO-1",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/10/Final-evaluation-report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/10/Final-evaluation-report.pdf",
+      "local_pdf": "sources/psca_evals/2025-10-28_Final-evaluation-report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-10-03-AUDIO-2",
@@ -1176,7 +1926,18 @@
         "M/s OTEC"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-10-03-AUDIO-2",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/10/Final-evaluation-report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/10/Final-evaluation-report.pdf",
+      "local_pdf": "sources/psca_evals/2025-10-28_Final-evaluation-report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-09-27-INFRA-LOT1",
@@ -1228,7 +1989,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-09-27-INFRA-LOT1",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report.pdf",
+      "local_pdf": "sources/psca_evals/2025-11-28_Final-evaluation-Report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-09-27-INFRA-LOT2",
@@ -1270,7 +2042,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-09-27-INFRA-LOT2",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report.pdf",
+      "local_pdf": "sources/psca_evals/2025-11-28_Final-evaluation-Report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-09-18-STAT-LOT1",
@@ -1320,7 +2103,18 @@
         "M/s Arian International Traders"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-09-18-STAT-LOT1",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report_Stationery.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report_Stationery.pdf",
+      "local_pdf": "sources/psca_evals/2025-11-04_Final-evaluation-Report_Stationery.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-09-18-STAT-LOT2",
@@ -1372,7 +2166,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-09-18-STAT-LOT2",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report_Stationery.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/11/Final-evaluation-Report_Stationery.pdf",
+      "local_pdf": "sources/psca_evals/2025-11-04_Final-evaluation-Report_Stationery.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-08-05-UPS",
@@ -1417,7 +2222,18 @@
         "M/s Pioneer Systems"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-08-05-UPS",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/09/Final-evaluation-report-ups.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/09/Final-evaluation-report-ups.pdf",
+      "local_pdf": "sources/psca_evals/2025-09-02_Final-evaluation-report-ups.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-07-22-HEALTH",
@@ -1464,7 +2280,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-07-22-HEALTH",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-Evaluation-Report_Health_Insurance.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-Evaluation-Report_Health_Insurance.pdf",
+      "local_pdf": "sources/psca_evals/2025-08-18_Final-Evaluation-Report_Health_Insurance.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-06-15-TOWER",
@@ -1506,7 +2333,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-06-15-TOWER",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (RFP)",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report_GUYED-MAST-TOWERS-.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report_GUYED-MAST-TOWERS-.pdf",
+      "local_pdf": "sources/psca_evals/2025-07-31_Final-evaluation-report_GUYED-MAST-TOWERS-.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-06-12-OFCK",
@@ -1548,7 +2386,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-06-12-OFCK",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-evaluation-report-OM-OFC-Kasur.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-evaluation-report-OM-OFC-Kasur.pdf",
+      "local_pdf": "sources/psca_evals/2025-08-26_Final-evaluation-report-OM-OFC-Kasur.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-06-02-ACD",
@@ -1614,7 +2463,18 @@
         "M/s MMB Technologies"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-06-02-ACD",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-evaluation-report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/08/Final-evaluation-report.pdf",
+      "local_pdf": "sources/psca_evals/2025-08-21_Final-evaluation-report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-24-EARTH",
@@ -1656,7 +2516,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-24-EARTH",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/09/Final-evaluation-report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/09/Final-evaluation-report.pdf",
+      "local_pdf": "sources/psca_evals/2025-09-23_Final-evaluation-report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-22-FENCE",
@@ -1701,7 +2572,18 @@
         "M/s Nexus Builders (Pvt.) Ltd."
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-22-FENCE",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-1.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-1.pdf",
+      "local_pdf": "sources/psca_evals/2025-07-17_Final-evaluation-report-1.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-22-UVP",
@@ -1743,7 +2625,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-22-UVP",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-2.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-2.pdf",
+      "local_pdf": "sources/psca_evals/2025-07-21_Final-evaluation-report-2.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-22-RENTAL-LOT1",
@@ -1785,7 +2678,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-22-RENTAL-LOT1",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-3.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-3.pdf",
+      "local_pdf": "sources/psca_evals/2025-07-23_Final-evaluation-report-3.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-22-RENTAL-LOT2",
@@ -1832,7 +2736,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-22-RENTAL-LOT2",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-3.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report-3.pdf",
+      "local_pdf": "sources/psca_evals/2025-07-23_Final-evaluation-report-3.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-22-AV",
@@ -1876,7 +2791,18 @@
     },
     "linked_ids": [
       "ADP-014219202506100"
-    ]
+    ],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-22-AV",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/07/Final-evaluation-report.pdf",
+      "local_pdf": "sources/psca_evals/2025-07-01_Final-evaluation-report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-22-LTE",
@@ -1921,7 +2847,18 @@
         "M/s PMCL (Jazz)"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-22-LTE",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/10/Final-evaluation-report_PROCUREMENT-OF-LTE-A-HANDSETS.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/10/Final-evaluation-report_PROCUREMENT-OF-LTE-A-HANDSETS.pdf",
+      "local_pdf": "sources/psca_evals/2025-10-13_Final-evaluation-report_PROCUREMENT-OF-LTE-A-HANDSETS.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-15-CELL",
@@ -1968,7 +2905,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-15-CELL",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Cellular.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Cellular.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-13_Final-evaluation-report_Cellular.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-15-FW-NGFW",
@@ -2015,7 +2963,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-15-FW-NGFW",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (RFP)",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-Evaluation-Report-RFP_Firewall.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-Evaluation-Report-RFP_Firewall.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-04_Final-Evaluation-Report-RFP_Firewall.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-15-FW-WAF",
@@ -2060,7 +3019,18 @@
         "M/s Orbin Technologies (Disqualified on Router item)"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-15-FW-WAF",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (RFP)",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-Evaluation-Report-RFP_Firewall.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-Evaluation-Report-RFP_Firewall.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-04_Final-Evaluation-Report-RFP_Firewall.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-13-MOSQUE",
@@ -2107,7 +3077,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-13-MOSQUE",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Mosque.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Mosque.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-13_Final-evaluation-report_Mosque.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-12-DVD",
@@ -2162,7 +3143,18 @@
         "M/s Uzair Construction & Services"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-12-DVD",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_DVDs.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_DVDs.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-10_Final-evaluation-report_DVDs.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-05-12-HP",
@@ -2202,7 +3194,18 @@
         "M/s Uzair Construction & Services"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-05-12-HP",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Headphones.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Headphones.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-04_Final-evaluation-report_Headphones.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-04-30-PABX",
@@ -2254,7 +3257,18 @@
         "M/s Premier Solutions"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-04-30-PABX",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_PABX.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_PABX.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-13_Final-evaluation-report_PABX.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-04-30-STJAN",
@@ -2300,7 +3314,18 @@
         "M/s Khurram Enterprises"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-04-30-STJAN",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report-Stationary-and-Janitorial-Items.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report-Stationary-and-Janitorial-Items.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-11_Final-evaluation-report-Stationary-and-Janitorial-Items.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-04-28-HOSTEL",
@@ -2360,7 +3385,18 @@
         "M/s Musa Enterprises Services (Not quoted)"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-04-28-HOSTEL",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Janitorial.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report_Janitorial.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-04_Final-evaluation-report_Janitorial.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/56/22nd April/25",
@@ -2406,7 +3442,18 @@
         "M/s NRTC (Financial bid not received on e-PADS)"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/56/22nd April/25",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/06/Final-evaluation-report.pdf",
+      "local_pdf": "sources/psca_evals/2025-06-17_Final-evaluation-report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-04-15-GEN",
@@ -2452,7 +3499,18 @@
         "M/s Millat Tractor Limited"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-04-15-GEN",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-evaluation-report_generators.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-evaluation-report_generators.pdf",
+      "local_pdf": "sources/psca_evals/2025-05-27_Final-evaluation-report_generators.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-04-10-OFC-LOT1",
@@ -2493,7 +3551,18 @@
         "M/s Reliance Solutions (Lot I)"
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-04-10-OFC-LOT1",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "local_pdf": "sources/psca_evals/2025-05-26_Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-04-10-OFC-LOT23",
@@ -2533,7 +3602,18 @@
         "M/s Litech Pakistan (Pvt.) Ltd."
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-04-10-OFC-LOT23",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "local_pdf": "sources/psca_evals/2025-05-26_Final-evaluation-report_MISCELLANEOUS-EQUIPMENT.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2025-04-05-ECHALLAN",
@@ -2590,7 +3670,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2025-04-05-ECHALLAN",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope (RFP)",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-Evaluation-Report.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/05/Final-Evaluation-Report.pdf",
+      "local_pdf": "sources/psca_evals/2025-05-26_Final-Evaluation-Report.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2024-11-27-FG200",
@@ -2632,7 +3723,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2024-11-27-FG200",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2025/01/Final-Evaluation-Report_PROCUREMENT-OF-FORTIGATE-200F.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2025/01/Final-Evaluation-Report_PROCUREMENT-OF-FORTIGATE-200F.pdf",
+      "local_pdf": "sources/psca_evals/2025-01-10_Final-Evaluation-Report_PROCUREMENT-OF-FORTIGATE-200F.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/09/06th September/24",
@@ -2679,7 +3781,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/09/06th September/24",
+      "closing_date": null,
+      "procedure": "Single Stage One Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2024/10/Evaluation-Report-4G-Sims-Data.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2024/10/Evaluation-Report-4G-Sims-Data.pdf",
+      "local_pdf": "sources/psca_evals/2024-10-04_Evaluation-Report-4G-Sims-Data.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2024-02-17-CHAIRS",
@@ -2716,7 +3829,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2024-02-17-CHAIRS",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2024/04/Final-Evaluation-Report_Chairs.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2024/04/Final-Evaluation-Report_Chairs.pdf",
+      "local_pdf": "sources/psca_evals/2024-04-02_Final-Evaluation-Report_Chairs.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2023-12-28-STAT-LOT1",
@@ -2758,7 +3882,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2023-12-28-STAT-LOT1",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope (Item-Wise Rate Evaluation)",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2024/01/Final-Evaluation.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2024/01/Final-Evaluation.pdf",
+      "local_pdf": "sources/psca_evals/2024-01-26_Final-Evaluation.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2023-12-28-STAT-LOT2",
@@ -2800,7 +3935,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2023-12-28-STAT-LOT2",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2024/01/Final-Evaluation.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2024/01/Final-Evaluation.pdf",
+      "local_pdf": "sources/psca_evals/2024-01-26_Final-Evaluation.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "PSCA/2023-12-23-ECHALLAN",
@@ -2882,7 +4028,18 @@
         }
       ]
     },
-    "linked_ids": []
+    "linked_ids": [],
+    "procurement": {
+      "portal": "psca",
+      "tender_ref": "PSCA/2023-12-23-ECHALLAN",
+      "closing_date": null,
+      "procedure": "Single Stage Two Envelope",
+      "notice_url": "https://psca.gop.pk/wp-content/uploads/2024/01/Final-Evaluation-of-E-Challan.pdf",
+      "evaluation_url": "https://psca.gop.pk/wp-content/uploads/2024/01/Final-Evaluation-of-E-Challan.pdf",
+      "local_pdf": "sources/psca_evals/2024-01-27_Final-Evaluation-of-E-Challan.pdf",
+      "epads_ref": null,
+      "ppra_ref": null
+    }
   },
   {
     "id": "ADP-013119202605263",
@@ -6536,7 +7693,8 @@
       "diff_tag": "New in FY 2026–27"
     },
     "linked_ids": [
-      "LWMC-2026-WEIGHBRIDGE"
+      "LWMC-2026-WEIGHBRIDGE",
+      "LWMC-2026-SECONDARY-TRANSPORT"
     ],
     "disclosure": {
       "has_estimate_or_budget": true,
